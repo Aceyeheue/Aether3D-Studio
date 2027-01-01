@@ -33,7 +33,7 @@ render:
   cloud_rendering: true
   local_rendering: false
   output_format: "mp4"
-  blender_version: "4.0.2"
+  blender_version: "5.3"
   cycles:
     device: "CUDA"
     use_denoising: false
