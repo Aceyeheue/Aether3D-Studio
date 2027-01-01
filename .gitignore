@@ -1,0 +1,50 @@
+Python
+
+pycache/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+Secrets and environment variables
+
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.pem
+*.key
+
+Blender temporary files
+
+*.blend1
+*.blend2
+*.tmp
+
+Render outputs
+
+renders/
+output/
+exports/
+*.mp4
+*.mov
+*.avi
+
+Logs and cache
+
+logs/
+cache/
+.temp/
+*.log
+
+Operating system
+
+.DS_Store
+Thumbs.db
+
+IDE
+
+.vscode/
+.idea/
