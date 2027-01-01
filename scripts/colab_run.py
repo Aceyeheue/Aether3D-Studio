@@ -6,6 +6,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import subprocess
 import tarfile
 import urllib.request
@@ -15,8 +16,8 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = Path(os.environ.get("BLENDER_CACHE") or ("/content/blender" if Path("/content").is_dir() else ROOT / "cache"))
-OUTPUT = ROOT / "output" / "render_test.png"
-LIBRARIES = ["libxi6", "libxxf86vm1", "libxfixes3", "libxrender1", "libxkbcommon0", "libsm6", "libgl1"]
+OUTPUT = ROOT / "output"
+LIBRARIES = ["libxi6", "libxxf86vm1", "libxfixes3", "libxrender1", "libxkbcommon0", "libsm6", "libgl1", "ffmpeg"]
 
 
 def fetch(url):
@@ -64,18 +65,30 @@ def main():
     config = yaml.safe_load((ROOT / "config" / "studio.yaml").read_text(encoding="utf-8"))
     binary = install_blender(config["render"]["blender_version"])
 
-    OUTPUT.parent.mkdir(exist_ok=True)
-    OUTPUT.unlink(missing_ok=True)
-    settings = OUTPUT.parent / "config.json"
+    job = json.loads((ROOT / "render" / "job.json").read_text(encoding="utf-8"))
+    frames = CACHE.parent / "frames"
+    shutil.rmtree(frames, ignore_errors=True)
+    frames.mkdir(parents=True)
+    OUTPUT.mkdir(exist_ok=True)
+    settings = OUTPUT / "config.json"
     settings.write_text(json.dumps(config), encoding="utf-8")
     subprocess.run(
         [str(binary), "--background", "--factory-startup", "--python-exit-code", "1",
-         "--python", str(ROOT / "scripts" / "render_test.py"), "--", str(settings), str(OUTPUT)],
+         "--python", str(ROOT / "scripts" / job["script"]), "--",
+         str(settings), str(frames), job["mode"]],
         check=True,
     )
-    if not OUTPUT.exists():
-        raise SystemExit("Blender finished but no image was written.")
-    print("Done:", OUTPUT)
+    source = str(frames / "frame_%04d.png")
+    rate = str(config["production"]["frame_rate"])
+    if job["mode"] == "preview":
+        target = OUTPUT / "preview.png"
+        command = ["ffmpeg", "-y", "-i", source, "-vf", "tile=2x2:padding=8", "-frames:v", "1"]
+    else:
+        target = OUTPUT / "video.mp4"
+        command = ["ffmpeg", "-y", "-framerate", rate, "-i", source,
+                   "-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart"]
+    subprocess.run([*command, str(target)], check=True)
+    print("Done:", target)
 
 
 if __name__ == "__main__":

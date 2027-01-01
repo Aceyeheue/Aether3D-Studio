@@ -16,7 +16,8 @@ ROOT = Path(__file__).resolve().parent.parent
 JOB = ROOT / "kaggle_job"
 RESULT = ROOT / "result"
 SLUG = "aether3d-render-test"
-FILES = ["scripts/colab_run.py", "scripts/render_test.py", "config/studio.yaml"]
+FILES = ["scripts/colab_run.py", "scripts/render_test.py", "scripts/engine_scene.py",
+         "config/studio.yaml", "render/job.json"]
 
 KERNEL = '''import base64, os, shutil, subprocess, sys
 from pathlib import Path
@@ -28,7 +29,8 @@ for name, data in {files!r}.items():
     path.write_bytes(base64.b64decode(data))
 os.environ["BLENDER_CACHE"] = "/tmp/blender"
 subprocess.run([sys.executable, str(root / "scripts/colab_run.py")], check=True)
-shutil.copy(root / "output/render_test.png", "/kaggle/working/render_test.png")
+for path in (root / "output").glob("[pv]*.[pm][np]*"):
+    shutil.copy(path, "/kaggle/working/" + path.name)
 '''
 
 
@@ -65,10 +67,10 @@ def main():
     }
     (JOB / "kernel-metadata.json").write_text(json.dumps(metadata), encoding="utf-8")
 
-    if "push error" in kaggle("kernels", "push", "-p", str(JOB), "-t", "3600").lower():
+    if "push error" in kaggle("kernels", "push", "-p", str(JOB), "-t", "18000").lower():
         raise SystemExit("Kaggle rejected the job.")
 
-    deadline = time.time() + 100 * 60
+    deadline = time.time() + 310 * 60
     state = None
     while state is None:
         if time.time() > deadline:
@@ -82,9 +84,9 @@ def main():
     download = JOB / "output"
     kaggle("kernels", "output", kernel, "-p", str(download))
     for path in download.rglob("*"):
-        if path.name == "render_test.png" or path.suffix == ".log":
+        if path.suffix in (".png", ".mp4", ".log"):
             shutil.copy(path, RESULT / path.name)
-    if state != "complete" or not (RESULT / "render_test.png").exists():
+    if state != "complete" or not list(RESULT.glob("[pv]*.[pm][np]*")):
         sys.exit(f"Render failed with status: {state}")
 
 
