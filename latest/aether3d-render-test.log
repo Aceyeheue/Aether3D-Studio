@@ -1,115 +1,610 @@
-[{"stream_name":"stdout","time":1.223951855,"data":"Fri Jan  1 22:58:02 2027       \n"}
-,{"stream_name":"stdout","time":1.223988904,"data":"+-----------------------------------------------------------------------------------------+\n"}
-,{"stream_name":"stdout","time":1.22399307,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
-,{"stream_name":"stdout","time":1.224008304,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
-,{"stream_name":"stdout","time":1.22401249,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
-,{"stream_name":"stdout","time":1.224016615,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
-,{"stream_name":"stdout","time":1.224020434,"data":"|                                         |                        |               MIG M. |\n"}
-,{"stream_name":"stdout","time":1.224024587,"data":"|=========================================+========================+======================|\n"}
-,{"stream_name":"stdout","time":1.2752265139999999,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
-,{"stream_name":"stdout","time":1.27524645,"data":"| N/A   54C    P8             12W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
-,{"stream_name":"stdout","time":1.2752523519999999,"data":"|                                         |                        |                  N/A |\n"}
-,{"stream_name":"stdout","time":1.2752576420000001,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
-,{"stream_name":"stdout","time":1.275262814,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
-,{"stream_name":"stdout","time":1.275268142,"data":"| N/A   51C    P8             11W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
-,{"stream_name":"stdout","time":1.275273689,"data":"|                                         |                        |                  N/A |\n"}
-,{"stream_name":"stdout","time":1.275278946,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
-,{"stream_name":"stdout","time":1.276042241,"data":"\n"}
-,{"stream_name":"stdout","time":1.276056095,"data":"+-----------------------------------------------------------------------------------------+\n"}
-,{"stream_name":"stdout","time":1.276061093,"data":"| Processes:                                                                              |\n"}
-,{"stream_name":"stdout","time":1.276066186,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
-,{"stream_name":"stdout","time":1.27607156,"data":"|        ID   ID                                                               Usage      |\n"}
-,{"stream_name":"stdout","time":1.276076914,"data":"|=========================================================================================|\n"}
-,{"stream_name":"stdout","time":1.277595232,"data":"|  No running processes found                                                             |\n"}
-,{"stream_name":"stdout","time":1.2776096780000001,"data":"+-----------------------------------------------------------------------------------------+\n"}
-,{"stream_name":"stderr","time":5.746366549,"data":"W: Skipping acquire of configured file 'main/source/Sources' as repository 'https://r2u.stat.illinois.edu/ubuntu noble InRelease' does not seem to provide it (sources.list entry misspelt?)\n"}
-,{"stream_name":"stdout","time":10.718822679,"data":"(Reading database ... \r(Reading database ... 5%\r(Reading database ... 10%\r(Reading database ... 15%\r(Reading database ... 20%\r(Reading database ... 25%\r(Reading database ... 30%\r(Reading database ... 35%\r(Reading database ... 40%\r(Reading database ... 45%\r(Reading database ... 50%\r(Reading database ... 55%\r(Reading database ... 60%\r(Reading database ... 65%\r(Reading database ... 70%\r(Reading database ... 75%\r(Reading database ... 80%\r(Reading database ... 85%\r(Reading database ... 90%\r(Reading database ... 95%\r(Reading database ... 100%\r(Reading database ... 130198 files and directories currently installed.)\r\n"}
-,{"stream_name":"stdout","time":10.722633444,"data":"Preparing to unpack .../libxi6_2%3a1.8.1-1ubuntu0.2_amd64.deb ...\r\n"}
-,{"stream_name":"stdout","time":10.759579432,"data":"Unpacking libxi6:amd64 (2:1.8.1-1ubuntu0.2) over (2:1.8.1-1build1) ...\r\n"}
-,{"stream_name":"stdout","time":10.888155643,"data":"Preparing to unpack .../libxrender-dev_1%3a0.9.10-1.1ubuntu0.1_amd64.deb ...\r\n"}
-,{"stream_name":"stdout","time":10.915365604,"data":"Unpacking libxrender-dev:amd64 (1:0.9.10-1.1ubuntu0.1) over (1:0.9.10-1.1build1) ...\r\n"}
-,{"stream_name":"stdout","time":11.065324001,"data":"Preparing to unpack .../libxrender1_1%3a0.9.10-1.1ubuntu0.1_amd64.deb ...\r\n"}
-,{"stream_name":"stdout","time":11.098769539,"data":"Unpacking libxrender1:amd64 (1:0.9.10-1.1ubuntu0.1) over (1:0.9.10-1.1build1) ...\r\n"}
-,{"stream_name":"stdout","time":11.266908353,"data":"Setting up libxi6:amd64 (2:1.8.1-1ubuntu0.2) ...\r\n"}
-,{"stream_name":"stdout","time":11.294931894,"data":"Setting up libxrender1:amd64 (1:0.9.10-1.1ubuntu0.1) ...\r\n"}
-,{"stream_name":"stdout","time":11.321408313,"data":"Setting up libxrender-dev:amd64 (1:0.9.10-1.1ubuntu0.1) ...\r\n"}
-,{"stream_name":"stdout","time":11.348591961,"data":"Processing triggers for libc-bin (2.39-0ubuntu8.9) ...\r\n"}
-,{"stream_name":"stdout","time":11.582730426,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbbbind_2_5.so.3 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":11.58275105,"data":"\r\n"}
-,{"stream_name":"stdout","time":11.582766914,"data":"/sbin/ldconfig.real: /usr/local/lib/libur_adapter_level_zero.so.0 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":11.582771599,"data":"\r\n"}
-,{"stream_name":"stdout","time":11.58297208,"data":"/sbin/ldconfig.real: /usr/local/lib/libtcm.so.1 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":11.583020043,"data":"\r\n"}
-,{"stream_name":"stdout","time":11.58303004,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbbbind.so.3 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":11.583034462,"data":"\r\n"}
-,{"stream_name":"stdout","time":11.583038205,"data":"/sbin/ldconfig.real: /usr/local/lib/libur_adapter_level_zero_v2.so.0 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":11.583042699,"data":"\r\n"}
-,{"stream_name":"stdout","time":11.583046258,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbbbind_2_0.so.3 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":11.583050575,"data":"\r\n"}
-,{"stream_name":"stdout","time":11.583160017,"data":"/sbin/ldconfig.real: /usr/local/lib/libur_loader.so.0 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":11.583169945,"data":"\r\n"}
-,{"stream_name":"stdout","time":11.583174394,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbb.so.12 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":11.583178041,"data":"\r\n"}
-,{"stream_name":"stdout","time":11.58318113,"data":"/sbin/ldconfig.real: /usr/local/lib/libumf.so.1 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":11.583184935,"data":"\r\n"}
-,{"stream_name":"stdout","time":11.583188571,"data":"/sbin/ldconfig.real: /usr/local/lib/libur_adapter_opencl.so.0 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":11.583230406,"data":"\r\n"}
-,{"stream_name":"stdout","time":11.583235614,"data":"/sbin/ldconfig.real: /usr/local/lib/libtcm_debug.so.1 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":11.583239738,"data":"\r\n"}
-,{"stream_name":"stdout","time":11.583246049,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbbmalloc_proxy.so.2 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":11.583249737,"data":"\r\n"}
-,{"stream_name":"stdout","time":11.583253325,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbbmalloc.so.2 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":11.58325728,"data":"\r\n"}
-,{"stream_name":"stdout","time":11.583260896,"data":"/sbin/ldconfig.real: /usr/local/lib/libhwloc.so.15 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":11.583296,"data":"\r\n"}
-,{"stream_name":"stderr","time":15.047100784,"data":"/tmp/repo/scripts/colab_run.py:54: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
-,{"stream_name":"stderr","time":15.047126016,"data":"  bundle.extractall(CACHE)\n"}
-,{"stream_name":"stdout","time":43.283590657,"data":"00:03.060  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library\n"}
-,{"stream_name":"stdout","time":44.763913176,"data":"00:04.540  render           | Saved: '/tmp/frames/frame_0001.png'\n"}
-,{"stream_name":"stdout","time":44.764140837,"data":"Rendering on: Tesla T4, Tesla T4\n"}
-,{"stream_name":"stdout","time":44.764152213,"data":"FRAME 1/4 done\n"}
-,{"stream_name":"stdout","time":45.602277471,"data":"00:05.379  render           | Saved: '/tmp/frames/frame_0002.png'\n"}
-,{"stream_name":"stdout","time":45.602448811,"data":"FRAME 2/4 done\n"}
-,{"stream_name":"stdout","time":46.873330756,"data":"00:06.650  render           | Saved: '/tmp/frames/frame_0003.png'\n"}
-,{"stream_name":"stdout","time":46.873519073,"data":"FRAME 3/4 done\n"}
-,{"stream_name":"stdout","time":48.125618694,"data":"00:07.902  render           | Saved: '/tmp/frames/frame_0004.png'\n"}
-,{"stream_name":"stdout","time":48.125782798,"data":"FRAME 4/4 done\n"}
-,{"stream_name":"stdout","time":48.410008367,"data":"Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)\n"}
-,{"stream_name":"stdout","time":48.418321983,"data":"\n"}
-,{"stream_name":"stdout","time":48.41834476,"data":"Blender quit\n"}
-,{"stream_name":"stderr","time":48.686477456,"data":"ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers\n"}
-,{"stream_name":"stderr","time":48.686514258,"data":"  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)\n"}
-,{"stream_name":"stderr","time":48.686527005,"data":"  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared\n"}
-,{"stream_name":"stderr","time":48.69234383,"data":"  libavutil      58. 29.100 / 58. 29.100\n"}
-,{"stream_name":"stderr","time":48.69252305,"data":"  libavcodec     60. 31.102 / 60. 31.102\n"}
-,{"stream_name":"stderr","time":48.692672123,"data":"  libavformat    60. 16.100 / 60. 16.100\n"}
-,{"stream_name":"stderr","time":48.69283652,"data":"  libavdevice    60.  3.100 / 60.  3.100\n"}
-,{"stream_name":"stderr","time":48.69298635,"data":"  libavfilter     9. 12.100 /  9. 12.100\n"}
-,{"stream_name":"stderr","time":48.693009257,"data":"  libswscale      7.  5.100 /  7.  5.100\n"}
-,{"stream_name":"stderr","time":48.693014208,"data":"  libswresample   4. 12.100 /  4. 12.100\n"}
-,{"stream_name":"stderr","time":48.69301905,"data":"  libpostproc    57.  3.100 / 57.  3.100\n"}
-,{"stream_name":"stderr","time":48.746742738,"data":"Input #0, image2, from '/tmp/frames/frame_%04d.png':\n"}
-,{"stream_name":"stderr","time":48.747078007,"data":"  Duration: 00:00:00.16, start: 0.000000, bitrate: N/A\n"}
-,{"stream_name":"stderr","time":48.74828081,"data":"  Stream #0:0: Video: png, rgba(pc, gbr/bt709/iec61966-2-1), 960x540 [SAR 2834:2834 DAR 16:9], 25 fps, 25 tbr, 25 tbn\n"}
-,{"stream_name":"stderr","time":48.757004918,"data":"Stream mapping:\n"}
-,{"stream_name":"stderr","time":48.757530853,"data":"  Stream #0:0 -\u003e #0:0 (png (native) -\u003e png (native))\n"}
-,{"stream_name":"stderr","time":48.757572714,"data":"Press [q] to stop, [?] for help\n"}
-,{"stream_name":"stderr","time":48.80196238,"data":"Output #0, image2, to '/tmp/repo/output/preview.png':\n"}
-,{"stream_name":"stderr","time":48.801980268,"data":"  Metadata:\n"}
-,{"stream_name":"stderr","time":48.801983541,"data":"    encoder         : Lavf60.16.100\n"}
-,{"stream_name":"stderr","time":48.801986211,"data":"  Stream #0:0: Video: png, rgba(pc, gbr/bt709/iec61966-2-1, progressive), 1928x1088 [SAR 2834:2834 DAR 241:136], q=2-31, 200 kb/s, 6.25 fps, 6.25 tbn\n"}
-,{"stream_name":"stderr","time":48.801988963,"data":"    Metadata:\n"}
-,{"stream_name":"stderr","time":48.801999363,"data":"      encoder         : Lavc60.31.102 png\n"}
-,{"stream_name":"stderr","time":49.261719301,"data":"frame=    0 fps=0.0 q=-0.0 size=       0kB time=00:00:00.00 bitrate=N/A speed=   0x    \r[image2 @ 0x5c895ebc9d00] The specified filename '/tmp/repo/output/preview.png' does not contain an image sequence pattern or a pattern is invalid.\n"}
-,{"stream_name":"stderr","time":49.261747843,"data":"[image2 @ 0x5c895ebc9d00] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.\n"}
-,{"stream_name":"stderr","time":49.263145253,"data":"[out#0/image2 @ 0x5c895ebc95c0] video:2493kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown\n"}
-,{"stream_name":"stderr","time":49.263162645,"data":"frame=    1 fps=0.0 q=-0.0 Lsize=N/A time=00:00:00.00 bitrate=N/A speed=   0x    \n"}
-,{"stream_name":"stdout","time":49.293638076,"data":"Downloading blender-5.3.1-linux-x64.tar.xz\n"}
-,{"stream_name":"stdout","time":49.293671468,"data":"Done: /tmp/repo/output/preview.png\n"}
-,{"stream_name":"stderr","time":51.517795185,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
-,{"stream_name":"stderr","time":51.517831617,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
-,{"stream_name":"stderr","time":51.761708134,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
-,{"stream_name":"stderr","time":51.761732352,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
-,{"stream_name":"stderr","time":53.283330012,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
-,{"stream_name":"stderr","time":54.207875843,"data":"[NbConvertApp] Writing 307002 bytes to __results__.html\n"}
+[{"stream_name":"stdout","time":1.6316525880000001,"data":"Fri Jan  1 23:02:15 2027       \n"}
+,{"stream_name":"stdout","time":1.6316895599999999,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":1.631695661,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":1.631700206,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.631704337,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":1.631708232,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":1.631712264,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":1.631716502,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":1.699262512,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":1.699283828,"data":"| N/A   41C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":1.699290409,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":1.699295883,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.699301629,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":1.699307143,"data":"| N/A   41C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":1.699312728,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":1.699318328,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.700059792,"data":"\n"}
+,{"stream_name":"stdout","time":1.700074953,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":1.700079997,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":1.700085562,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":1.700091163,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":1.700096776,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":1.701710404,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":1.7017215380000001,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stderr","time":6.661047065,"data":"W: Skipping acquire of configured file 'main/source/Sources' as repository 'https://r2u.stat.illinois.edu/ubuntu noble InRelease' does not seem to provide it (sources.list entry misspelt?)\n"}
+,{"stream_name":"stdout","time":12.024229991,"data":"(Reading database ... \r(Reading database ... 5%\r(Reading database ... 10%\r(Reading database ... 15%\r(Reading database ... 20%\r(Reading database ... 25%\r(Reading database ... 30%\r(Reading database ... 35%\r(Reading database ... 40%\r(Reading database ... 45%\r(Reading database ... 50%\r(Reading database ... 55%\r(Reading database ... 60%\r(Reading database ... 65%\r(Reading database ... 70%\r(Reading database ... 75%\r(Reading database ... 80%\r(Reading database ... 85%\r(Reading database ... 90%\r(Reading database ... 95%\r(Reading database ... 100%\r(Reading database ... 130198 files and directories currently installed.)\r\n"}
+,{"stream_name":"stdout","time":12.028325911,"data":"Preparing to unpack .../libxi6_2%3a1.8.1-1ubuntu0.2_amd64.deb ...\r\n"}
+,{"stream_name":"stdout","time":12.062565553,"data":"Unpacking libxi6:amd64 (2:1.8.1-1ubuntu0.2) over (2:1.8.1-1build1) ...\r\n"}
+,{"stream_name":"stdout","time":12.193381396,"data":"Preparing to unpack .../libxrender-dev_1%3a0.9.10-1.1ubuntu0.1_amd64.deb ...\r\n"}
+,{"stream_name":"stdout","time":12.22611659,"data":"Unpacking libxrender-dev:amd64 (1:0.9.10-1.1ubuntu0.1) over (1:0.9.10-1.1build1) ...\r\n"}
+,{"stream_name":"stdout","time":12.387044228,"data":"Preparing to unpack .../libxrender1_1%3a0.9.10-1.1ubuntu0.1_amd64.deb ...\r\n"}
+,{"stream_name":"stdout","time":12.415914438,"data":"Unpacking libxrender1:amd64 (1:0.9.10-1.1ubuntu0.1) over (1:0.9.10-1.1build1) ...\r\n"}
+,{"stream_name":"stdout","time":12.568551713,"data":"Setting up libxi6:amd64 (2:1.8.1-1ubuntu0.2) ...\r\n"}
+,{"stream_name":"stdout","time":12.590838074,"data":"Setting up libxrender1:amd64 (1:0.9.10-1.1ubuntu0.1) ...\r\n"}
+,{"stream_name":"stdout","time":12.617284206,"data":"Setting up libxrender-dev:amd64 (1:0.9.10-1.1ubuntu0.1) ...\r\n"}
+,{"stream_name":"stdout","time":12.643036439,"data":"Processing triggers for libc-bin (2.39-0ubuntu8.9) ...\r\n"}
+,{"stream_name":"stdout","time":13.057002448,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbbbind_2_5.so.3 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":13.057028241,"data":"\r\n"}
+,{"stream_name":"stdout","time":13.057034062,"data":"/sbin/ldconfig.real: /usr/local/lib/libur_adapter_level_zero.so.0 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":13.0570385,"data":"\r\n"}
+,{"stream_name":"stdout","time":13.057096541,"data":"/sbin/ldconfig.real: /usr/local/lib/libtcm.so.1 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":13.057105371,"data":"\r\n"}
+,{"stream_name":"stdout","time":13.057195614,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbbbind.so.3 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":13.057203796,"data":"\r\n"}
+,{"stream_name":"stdout","time":13.057266159,"data":"/sbin/ldconfig.real: /usr/local/lib/libur_adapter_level_zero_v2.so.0 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":13.057272219,"data":"\r\n"}
+,{"stream_name":"stdout","time":13.057277199,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbbbind_2_0.so.3 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":13.057281836,"data":"\r\n"}
+,{"stream_name":"stdout","time":13.05731979,"data":"/sbin/ldconfig.real: /usr/local/lib/libur_loader.so.0 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":13.057326025,"data":"\r\n"}
+,{"stream_name":"stdout","time":13.057330642,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbb.so.12 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":13.057334716,"data":"\r\n"}
+,{"stream_name":"stdout","time":13.057373476,"data":"/sbin/ldconfig.real: /usr/local/lib/libumf.so.1 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":13.057379267,"data":"\r\n"}
+,{"stream_name":"stdout","time":13.057383764,"data":"/sbin/ldconfig.real: /usr/local/lib/libur_adapter_opencl.so.0 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":13.057406968,"data":"\r\n"}
+,{"stream_name":"stdout","time":13.057425121,"data":"/sbin/ldconfig.real: /usr/local/lib/libtcm_debug.so.1 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":13.057430247,"data":"\r\n"}
+,{"stream_name":"stdout","time":13.057470677,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbbmalloc_proxy.so.2 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":13.057476755,"data":"\r\n"}
+,{"stream_name":"stdout","time":13.057525017,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbbmalloc.so.2 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":13.057530949,"data":"\r\n"}
+,{"stream_name":"stdout","time":13.057535,"data":"/sbin/ldconfig.real: /usr/local/lib/libhwloc.so.15 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":13.057539282,"data":"\r\n"}
+,{"stream_name":"stderr","time":17.001876904,"data":"/tmp/repo/scripts/colab_run.py:54: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":17.001912232,"data":"  bundle.extractall(CACHE)\n"}
+,{"stream_name":"stdout","time":49.225450209,"data":"00:03.333  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library\n"}
+,{"stream_name":"stdout","time":53.026574124,"data":"00:07.134  render           | Saved: '/tmp/frames/frame_0001.png'\n"}
+,{"stream_name":"stdout","time":53.027260152,"data":"Rendering on: Tesla T4, Tesla T4\n"}
+,{"stream_name":"stdout","time":53.027273854,"data":"FRAME 1/240 done\n"}
+,{"stream_name":"stdout","time":55.797714684,"data":"00:09.905  render           | Saved: '/tmp/frames/frame_0002.png'\n"}
+,{"stream_name":"stdout","time":55.797902032,"data":"FRAME 2/240 done\n"}
+,{"stream_name":"stdout","time":58.692762289,"data":"00:12.800  render           | Saved: '/tmp/frames/frame_0003.png'\n"}
+,{"stream_name":"stdout","time":58.692974518,"data":"FRAME 3/240 done\n"}
+,{"stream_name":"stdout","time":61.872985687,"data":"00:15.980  render           | Saved: '/tmp/frames/frame_0004.png'\n"}
+,{"stream_name":"stdout","time":61.873242047,"data":"FRAME 4/240 done\n"}
+,{"stream_name":"stdout","time":65.039771221,"data":"00:19.147  render           | Saved: '/tmp/frames/frame_0005.png'\n"}
+,{"stream_name":"stdout","time":65.039851645,"data":"FRAME 5/240 done\n"}
+,{"stream_name":"stdout","time":68.192810049,"data":"00:22.300  render           | Saved: '/tmp/frames/frame_0006.png'\n"}
+,{"stream_name":"stdout","time":68.192978063,"data":"FRAME 6/240 done\n"}
+,{"stream_name":"stdout","time":71.414460758,"data":"00:25.522  render           | Saved: '/tmp/frames/frame_0007.png'\n"}
+,{"stream_name":"stdout","time":71.414696456,"data":"FRAME 7/240 done\n"}
+,{"stream_name":"stdout","time":74.567286206,"data":"00:28.674  render           | Saved: '/tmp/frames/frame_0008.png'\n"}
+,{"stream_name":"stdout","time":74.567515855,"data":"FRAME 8/240 done\n"}
+,{"stream_name":"stdout","time":77.567013937,"data":"00:31.674  render           | Saved: '/tmp/frames/frame_0009.png'\n"}
+,{"stream_name":"stdout","time":77.567255228,"data":"FRAME 9/240 done\n"}
+,{"stream_name":"stdout","time":80.522933917,"data":"00:34.630  render           | Saved: '/tmp/frames/frame_0010.png'\n"}
+,{"stream_name":"stdout","time":80.52316051,"data":"FRAME 10/240 done\n"}
+,{"stream_name":"stdout","time":83.502601697,"data":"00:37.610  render           | Saved: '/tmp/frames/frame_0011.png'\n"}
+,{"stream_name":"stdout","time":83.502827346,"data":"FRAME 11/240 done\n"}
+,{"stream_name":"stdout","time":86.42182881,"data":"00:40.529  render           | Saved: '/tmp/frames/frame_0012.png'\n"}
+,{"stream_name":"stdout","time":86.422080154,"data":"FRAME 12/240 done\n"}
+,{"stream_name":"stdout","time":88.929540458,"data":"00:43.037  render           | Saved: '/tmp/frames/frame_0013.png'\n"}
+,{"stream_name":"stdout","time":88.929711824,"data":"FRAME 13/240 done\n"}
+,{"stream_name":"stdout","time":91.329952508,"data":"00:45.437  render           | Saved: '/tmp/frames/frame_0014.png'\n"}
+,{"stream_name":"stdout","time":91.330071856,"data":"FRAME 14/240 done\n"}
+,{"stream_name":"stdout","time":93.620146901,"data":"00:47.727  render           | Saved: '/tmp/frames/frame_0015.png'\n"}
+,{"stream_name":"stdout","time":93.620356773,"data":"FRAME 15/240 done\n"}
+,{"stream_name":"stdout","time":95.984454396,"data":"00:50.092  render           | Saved: '/tmp/frames/frame_0016.png'\n"}
+,{"stream_name":"stdout","time":95.984645896,"data":"FRAME 16/240 done\n"}
+,{"stream_name":"stdout","time":98.3335852,"data":"00:52.441  render           | Saved: '/tmp/frames/frame_0017.png'\n"}
+,{"stream_name":"stdout","time":98.333674333,"data":"FRAME 17/240 done\n"}
+,{"stream_name":"stdout","time":100.727962938,"data":"00:54.835  render           | Saved: '/tmp/frames/frame_0018.png'\n"}
+,{"stream_name":"stdout","time":100.728238511,"data":"FRAME 18/240 done\n"}
+,{"stream_name":"stdout","time":103.121170759,"data":"00:57.228  render           | Saved: '/tmp/frames/frame_0019.png'\n"}
+,{"stream_name":"stdout","time":103.121276493,"data":"FRAME 19/240 done\n"}
+,{"stream_name":"stdout","time":105.499682074,"data":"00:59.607  render           | Saved: '/tmp/frames/frame_0020.png'\n"}
+,{"stream_name":"stdout","time":105.499708506,"data":"FRAME 20/240 done\n"}
+,{"stream_name":"stdout","time":107.871981272,"data":"01:01.979  render           | Saved: '/tmp/frames/frame_0021.png'\n"}
+,{"stream_name":"stdout","time":107.872011363,"data":"FRAME 21/240 done\n"}
+,{"stream_name":"stdout","time":110.261241008,"data":"01:04.368  render           | Saved: '/tmp/frames/frame_0022.png'\n"}
+,{"stream_name":"stdout","time":110.261403956,"data":"FRAME 22/240 done\n"}
+,{"stream_name":"stdout","time":112.662968359,"data":"01:06.770  render           | Saved: '/tmp/frames/frame_0023.png'\n"}
+,{"stream_name":"stdout","time":112.66306776,"data":"FRAME 23/240 done\n"}
+,{"stream_name":"stdout","time":115.119935683,"data":"01:09.227  render           | Saved: '/tmp/frames/frame_0024.png'\n"}
+,{"stream_name":"stdout","time":115.120025828,"data":"FRAME 24/240 done\n"}
+,{"stream_name":"stdout","time":117.574184658,"data":"01:11.681  render           | Saved: '/tmp/frames/frame_0025.png'\n"}
+,{"stream_name":"stdout","time":117.574227168,"data":"FRAME 25/240 done\n"}
+,{"stream_name":"stdout","time":119.979602311,"data":"01:14.087  render           | Saved: '/tmp/frames/frame_0026.png'\n"}
+,{"stream_name":"stdout","time":119.979784777,"data":"FRAME 26/240 done\n"}
+,{"stream_name":"stdout","time":122.41976609,"data":"01:16.527  render           | Saved: '/tmp/frames/frame_0027.png'\n"}
+,{"stream_name":"stdout","time":122.41990832,"data":"FRAME 27/240 done\n"}
+,{"stream_name":"stdout","time":124.85142065,"data":"01:18.958  render           | Saved: '/tmp/frames/frame_0028.png'\n"}
+,{"stream_name":"stdout","time":124.851497025,"data":"FRAME 28/240 done\n"}
+,{"stream_name":"stdout","time":127.328011673,"data":"01:21.435  render           | Saved: '/tmp/frames/frame_0029.png'\n"}
+,{"stream_name":"stdout","time":127.328038783,"data":"FRAME 29/240 done\n"}
+,{"stream_name":"stdout","time":129.892573591,"data":"01:24.000  render           | Saved: '/tmp/frames/frame_0030.png'\n"}
+,{"stream_name":"stdout","time":129.892621904,"data":"FRAME 30/240 done\n"}
+,{"stream_name":"stdout","time":132.196753948,"data":"01:26.304  render           | Saved: '/tmp/frames/frame_0031.png'\n"}
+,{"stream_name":"stdout","time":132.196994009,"data":"FRAME 31/240 done\n"}
+,{"stream_name":"stdout","time":134.497419438,"data":"01:28.604  render           | Saved: '/tmp/frames/frame_0032.png'\n"}
+,{"stream_name":"stdout","time":134.497451954,"data":"FRAME 32/240 done\n"}
+,{"stream_name":"stdout","time":136.970486594,"data":"01:31.078  render           | Saved: '/tmp/frames/frame_0033.png'\n"}
+,{"stream_name":"stdout","time":136.971001299,"data":"FRAME 33/240 done\n"}
+,{"stream_name":"stdout","time":139.355215204,"data":"01:33.462  render           | Saved: '/tmp/frames/frame_0034.png'\n"}
+,{"stream_name":"stdout","time":139.355441768,"data":"FRAME 34/240 done\n"}
+,{"stream_name":"stdout","time":141.739660809,"data":"01:35.847  render           | Saved: '/tmp/frames/frame_0035.png'\n"}
+,{"stream_name":"stdout","time":141.739828312,"data":"FRAME 35/240 done\n"}
+,{"stream_name":"stdout","time":144.129807601,"data":"01:38.237  render           | Saved: '/tmp/frames/frame_0036.png'\n"}
+,{"stream_name":"stdout","time":144.12988271,"data":"FRAME 36/240 done\n"}
+,{"stream_name":"stdout","time":146.515549117,"data":"01:40.623  render           | Saved: '/tmp/frames/frame_0037.png'\n"}
+,{"stream_name":"stdout","time":146.515733598,"data":"FRAME 37/240 done\n"}
+,{"stream_name":"stdout","time":148.976544244,"data":"01:43.084  render           | Saved: '/tmp/frames/frame_0038.png'\n"}
+,{"stream_name":"stdout","time":148.976650698,"data":"FRAME 38/240 done\n"}
+,{"stream_name":"stdout","time":151.477145452,"data":"01:45.584  render           | Saved: '/tmp/frames/frame_0039.png'\n"}
+,{"stream_name":"stdout","time":151.47717287,"data":"FRAME 39/240 done\n"}
+,{"stream_name":"stdout","time":153.986432363,"data":"01:48.093  render           | Saved: '/tmp/frames/frame_0040.png'\n"}
+,{"stream_name":"stdout","time":153.986501251,"data":"FRAME 40/240 done\n"}
+,{"stream_name":"stdout","time":156.495535375,"data":"01:50.603  render           | Saved: '/tmp/frames/frame_0041.png'\n"}
+,{"stream_name":"stdout","time":156.495731756,"data":"FRAME 41/240 done\n"}
+,{"stream_name":"stdout","time":159.092115049,"data":"01:53.199  render           | Saved: '/tmp/frames/frame_0042.png'\n"}
+,{"stream_name":"stdout","time":159.092227132,"data":"FRAME 42/240 done\n"}
+,{"stream_name":"stdout","time":161.71384775,"data":"01:55.821  render           | Saved: '/tmp/frames/frame_0043.png'\n"}
+,{"stream_name":"stdout","time":161.713964084,"data":"FRAME 43/240 done\n"}
+,{"stream_name":"stdout","time":164.342258892,"data":"01:58.449  render           | Saved: '/tmp/frames/frame_0044.png'\n"}
+,{"stream_name":"stdout","time":164.34243506,"data":"FRAME 44/240 done\n"}
+,{"stream_name":"stdout","time":166.985955645,"data":"02:01.093  render           | Saved: '/tmp/frames/frame_0045.png'\n"}
+,{"stream_name":"stdout","time":166.98609367,"data":"FRAME 45/240 done\n"}
+,{"stream_name":"stdout","time":169.67508124,"data":"02:03.782  render           | Saved: '/tmp/frames/frame_0046.png'\n"}
+,{"stream_name":"stdout","time":169.675286589,"data":"FRAME 46/240 done\n"}
+,{"stream_name":"stdout","time":172.537493122,"data":"02:06.645  render           | Saved: '/tmp/frames/frame_0047.png'\n"}
+,{"stream_name":"stdout","time":172.53767453,"data":"FRAME 47/240 done\n"}
+,{"stream_name":"stdout","time":175.382487621,"data":"02:09.490  render           | Saved: '/tmp/frames/frame_0048.png'\n"}
+,{"stream_name":"stdout","time":175.382531007,"data":"FRAME 48/240 done\n"}
+,{"stream_name":"stdout","time":178.222685141,"data":"02:12.330  render           | Saved: '/tmp/frames/frame_0049.png'\n"}
+,{"stream_name":"stdout","time":178.222719648,"data":"FRAME 49/240 done\n"}
+,{"stream_name":"stdout","time":181.107507455,"data":"02:15.215  render           | Saved: '/tmp/frames/frame_0050.png'\n"}
+,{"stream_name":"stdout","time":181.107719067,"data":"FRAME 50/240 done\n"}
+,{"stream_name":"stdout","time":184.061388101,"data":"02:18.168  render           | Saved: '/tmp/frames/frame_0051.png'\n"}
+,{"stream_name":"stdout","time":184.06142871,"data":"FRAME 51/240 done\n"}
+,{"stream_name":"stdout","time":186.979056859,"data":"02:21.086  render           | Saved: '/tmp/frames/frame_0052.png'\n"}
+,{"stream_name":"stdout","time":186.979304631,"data":"FRAME 52/240 done\n"}
+,{"stream_name":"stdout","time":190.075405164,"data":"02:24.182  render           | Saved: '/tmp/frames/frame_0053.png'\n"}
+,{"stream_name":"stdout","time":190.075432899,"data":"FRAME 53/240 done\n"}
+,{"stream_name":"stdout","time":193.098267122,"data":"02:27.205  render           | Saved: '/tmp/frames/frame_0054.png'\n"}
+,{"stream_name":"stdout","time":193.098455338,"data":"FRAME 54/240 done\n"}
+,{"stream_name":"stdout","time":196.031991322,"data":"02:30.139  render           | Saved: '/tmp/frames/frame_0055.png'\n"}
+,{"stream_name":"stdout","time":196.032018027,"data":"FRAME 55/240 done\n"}
+,{"stream_name":"stdout","time":198.89361564,"data":"02:33.001  render           | Saved: '/tmp/frames/frame_0056.png'\n"}
+,{"stream_name":"stdout","time":198.893697969,"data":"FRAME 56/240 done\n"}
+,{"stream_name":"stdout","time":201.718296739,"data":"02:35.825  render           | Saved: '/tmp/frames/frame_0057.png'\n"}
+,{"stream_name":"stdout","time":201.718561405,"data":"FRAME 57/240 done\n"}
+,{"stream_name":"stdout","time":204.504486279,"data":"02:38.612  render           | Saved: '/tmp/frames/frame_0058.png'\n"}
+,{"stream_name":"stdout","time":204.504697241,"data":"FRAME 58/240 done\n"}
+,{"stream_name":"stdout","time":207.281582813,"data":"02:41.389  render           | Saved: '/tmp/frames/frame_0059.png'\n"}
+,{"stream_name":"stdout","time":207.281618122,"data":"FRAME 59/240 done\n"}
+,{"stream_name":"stdout","time":210.168831916,"data":"02:44.276  render           | Saved: '/tmp/frames/frame_0060.png'\n"}
+,{"stream_name":"stdout","time":210.169016639,"data":"FRAME 60/240 done\n"}
+,{"stream_name":"stdout","time":212.993824691,"data":"02:47.101  render           | Saved: '/tmp/frames/frame_0061.png'\n"}
+,{"stream_name":"stdout","time":212.994071692,"data":"FRAME 61/240 done\n"}
+,{"stream_name":"stdout","time":215.844726542,"data":"02:49.952  render           | Saved: '/tmp/frames/frame_0062.png'\n"}
+,{"stream_name":"stdout","time":215.844950166,"data":"FRAME 62/240 done\n"}
+,{"stream_name":"stdout","time":218.714841895,"data":"02:52.822  render           | Saved: '/tmp/frames/frame_0063.png'\n"}
+,{"stream_name":"stdout","time":218.715145347,"data":"FRAME 63/240 done\n"}
+,{"stream_name":"stdout","time":221.66651059,"data":"02:55.774  render           | Saved: '/tmp/frames/frame_0064.png'\n"}
+,{"stream_name":"stdout","time":221.666544799,"data":"FRAME 64/240 done\n"}
+,{"stream_name":"stdout","time":224.568071956,"data":"02:58.675  render           | Saved: '/tmp/frames/frame_0065.png'\n"}
+,{"stream_name":"stdout","time":224.568163822,"data":"FRAME 65/240 done\n"}
+,{"stream_name":"stdout","time":227.460630355,"data":"03:01.568  render           | Saved: '/tmp/frames/frame_0066.png'\n"}
+,{"stream_name":"stdout","time":227.460767257,"data":"FRAME 66/240 done\n"}
+,{"stream_name":"stdout","time":230.367655593,"data":"03:04.475  render           | Saved: '/tmp/frames/frame_0067.png'\n"}
+,{"stream_name":"stdout","time":230.367753086,"data":"FRAME 67/240 done\n"}
+,{"stream_name":"stdout","time":233.319012532,"data":"03:07.426  render           | Saved: '/tmp/frames/frame_0068.png'\n"}
+,{"stream_name":"stdout","time":233.319167311,"data":"FRAME 68/240 done\n"}
+,{"stream_name":"stdout","time":236.336267337,"data":"03:10.443  render           | Saved: '/tmp/frames/frame_0069.png'\n"}
+,{"stream_name":"stdout","time":236.336499675,"data":"FRAME 69/240 done\n"}
+,{"stream_name":"stdout","time":239.349717783,"data":"03:13.457  render           | Saved: '/tmp/frames/frame_0070.png'\n"}
+,{"stream_name":"stdout","time":239.349763994,"data":"FRAME 70/240 done\n"}
+,{"stream_name":"stdout","time":242.364131671,"data":"03:16.471  render           | Saved: '/tmp/frames/frame_0071.png'\n"}
+,{"stream_name":"stdout","time":242.364177377,"data":"FRAME 71/240 done\n"}
+,{"stream_name":"stdout","time":245.396160475,"data":"03:19.503  render           | Saved: '/tmp/frames/frame_0072.png'\n"}
+,{"stream_name":"stdout","time":245.396380872,"data":"FRAME 72/240 done\n"}
+,{"stream_name":"stdout","time":248.434200635,"data":"03:22.541  render           | Saved: '/tmp/frames/frame_0073.png'\n"}
+,{"stream_name":"stdout","time":248.43437012,"data":"FRAME 73/240 done\n"}
+,{"stream_name":"stdout","time":251.482336498,"data":"03:25.590  render           | Saved: '/tmp/frames/frame_0074.png'\n"}
+,{"stream_name":"stdout","time":251.482602072,"data":"FRAME 74/240 done\n"}
+,{"stream_name":"stdout","time":254.610208196,"data":"03:28.717  render           | Saved: '/tmp/frames/frame_0075.png'\n"}
+,{"stream_name":"stdout","time":254.61023758,"data":"FRAME 75/240 done\n"}
+,{"stream_name":"stdout","time":257.74745786,"data":"03:31.855  render           | Saved: '/tmp/frames/frame_0076.png'\n"}
+,{"stream_name":"stdout","time":257.74766368,"data":"FRAME 76/240 done\n"}
+,{"stream_name":"stdout","time":260.918879166,"data":"03:35.026  render           | Saved: '/tmp/frames/frame_0077.png'\n"}
+,{"stream_name":"stdout","time":260.9190681,"data":"FRAME 77/240 done\n"}
+,{"stream_name":"stdout","time":264.305681059,"data":"03:38.413  render           | Saved: '/tmp/frames/frame_0078.png'\n"}
+,{"stream_name":"stdout","time":264.305778564,"data":"FRAME 78/240 done\n"}
+,{"stream_name":"stdout","time":267.594843667,"data":"03:41.702  render           | Saved: '/tmp/frames/frame_0079.png'\n"}
+,{"stream_name":"stdout","time":267.594934247,"data":"FRAME 79/240 done\n"}
+,{"stream_name":"stdout","time":270.814264509,"data":"03:44.921  render           | Saved: '/tmp/frames/frame_0080.png'\n"}
+,{"stream_name":"stdout","time":270.814429646,"data":"FRAME 80/240 done\n"}
+,{"stream_name":"stdout","time":274.074788922,"data":"03:48.182  render           | Saved: '/tmp/frames/frame_0081.png'\n"}
+,{"stream_name":"stdout","time":274.074829094,"data":"FRAME 81/240 done\n"}
+,{"stream_name":"stdout","time":277.395237436,"data":"03:51.502  render           | Saved: '/tmp/frames/frame_0082.png'\n"}
+,{"stream_name":"stdout","time":277.39526365,"data":"FRAME 82/240 done\n"}
+,{"stream_name":"stdout","time":280.882434955,"data":"03:54.990  render           | Saved: '/tmp/frames/frame_0083.png'\n"}
+,{"stream_name":"stdout","time":280.882603876,"data":"FRAME 83/240 done\n"}
+,{"stream_name":"stdout","time":284.480011128,"data":"03:58.587  render           | Saved: '/tmp/frames/frame_0084.png'\n"}
+,{"stream_name":"stdout","time":284.480218889,"data":"FRAME 84/240 done\n"}
+,{"stream_name":"stdout","time":288.212661999,"data":"04:02.320  render           | Saved: '/tmp/frames/frame_0085.png'\n"}
+,{"stream_name":"stdout","time":288.212714995,"data":"FRAME 85/240 done\n"}
+,{"stream_name":"stdout","time":291.934246183,"data":"04:06.041  render           | Saved: '/tmp/frames/frame_0086.png'\n"}
+,{"stream_name":"stdout","time":291.934433357,"data":"FRAME 86/240 done\n"}
+,{"stream_name":"stdout","time":295.768155752,"data":"04:09.875  render           | Saved: '/tmp/frames/frame_0087.png'\n"}
+,{"stream_name":"stdout","time":295.768185674,"data":"FRAME 87/240 done\n"}
+,{"stream_name":"stdout","time":299.500393981,"data":"04:13.607  render           | Saved: '/tmp/frames/frame_0088.png'\n"}
+,{"stream_name":"stdout","time":299.500470146,"data":"FRAME 88/240 done\n"}
+,{"stream_name":"stdout","time":303.197639303,"data":"04:17.305  render           | Saved: '/tmp/frames/frame_0089.png'\n"}
+,{"stream_name":"stdout","time":303.197834175,"data":"FRAME 89/240 done\n"}
+,{"stream_name":"stdout","time":306.977950244,"data":"04:21.085  render           | Saved: '/tmp/frames/frame_0090.png'\n"}
+,{"stream_name":"stdout","time":306.978111897,"data":"FRAME 90/240 done\n"}
+,{"stream_name":"stdout","time":310.74690282,"data":"04:24.854  render           | Saved: '/tmp/frames/frame_0091.png'\n"}
+,{"stream_name":"stdout","time":310.746985146,"data":"FRAME 91/240 done\n"}
+,{"stream_name":"stdout","time":314.58451035,"data":"04:28.692  render           | Saved: '/tmp/frames/frame_0092.png'\n"}
+,{"stream_name":"stdout","time":314.584556937,"data":"FRAME 92/240 done\n"}
+,{"stream_name":"stdout","time":318.419331855,"data":"04:32.526  render           | Saved: '/tmp/frames/frame_0093.png'\n"}
+,{"stream_name":"stdout","time":318.419524307,"data":"FRAME 93/240 done\n"}
+,{"stream_name":"stdout","time":322.21540795,"data":"04:36.322  render           | Saved: '/tmp/frames/frame_0094.png'\n"}
+,{"stream_name":"stdout","time":322.215541993,"data":"FRAME 94/240 done\n"}
+,{"stream_name":"stdout","time":326.158440422,"data":"04:40.265  render           | Saved: '/tmp/frames/frame_0095.png'\n"}
+,{"stream_name":"stdout","time":326.158496997,"data":"FRAME 95/240 done\n"}
+,{"stream_name":"stdout","time":330.546666333,"data":"04:44.654  render           | Saved: '/tmp/frames/frame_0096.png'\n"}
+,{"stream_name":"stdout","time":330.546893366,"data":"FRAME 96/240 done\n"}
+,{"stream_name":"stdout","time":334.848586226,"data":"04:48.956  render           | Saved: '/tmp/frames/frame_0097.png'\n"}
+,{"stream_name":"stdout","time":334.848664238,"data":"FRAME 97/240 done\n"}
+,{"stream_name":"stdout","time":339.191657513,"data":"04:53.299  render           | Saved: '/tmp/frames/frame_0098.png'\n"}
+,{"stream_name":"stdout","time":339.191767476,"data":"FRAME 98/240 done\n"}
+,{"stream_name":"stdout","time":343.533163567,"data":"04:57.640  render           | Saved: '/tmp/frames/frame_0099.png'\n"}
+,{"stream_name":"stdout","time":343.53332278,"data":"FRAME 99/240 done\n"}
+,{"stream_name":"stdout","time":348.007726164,"data":"05:02.115  render           | Saved: '/tmp/frames/frame_0100.png'\n"}
+,{"stream_name":"stdout","time":348.00797736,"data":"FRAME 100/240 done\n"}
+,{"stream_name":"stdout","time":352.744303648,"data":"05:06.851  render           | Saved: '/tmp/frames/frame_0101.png'\n"}
+,{"stream_name":"stdout","time":352.744535501,"data":"FRAME 101/240 done\n"}
+,{"stream_name":"stdout","time":357.614487186,"data":"05:11.722  render           | Saved: '/tmp/frames/frame_0102.png'\n"}
+,{"stream_name":"stdout","time":357.614668105,"data":"FRAME 102/240 done\n"}
+,{"stream_name":"stdout","time":362.575533232,"data":"05:16.683  render           | Saved: '/tmp/frames/frame_0103.png'\n"}
+,{"stream_name":"stdout","time":362.575774209,"data":"FRAME 103/240 done\n"}
+,{"stream_name":"stdout","time":367.611365485,"data":"05:21.718  render           | Saved: '/tmp/frames/frame_0104.png'\n"}
+,{"stream_name":"stdout","time":367.611401824,"data":"FRAME 104/240 done\n"}
+,{"stream_name":"stdout","time":372.674352077,"data":"05:26.781  render           | Saved: '/tmp/frames/frame_0105.png'\n"}
+,{"stream_name":"stdout","time":372.674524962,"data":"FRAME 105/240 done\n"}
+,{"stream_name":"stdout","time":377.80419721,"data":"05:31.911  render           | Saved: '/tmp/frames/frame_0106.png'\n"}
+,{"stream_name":"stdout","time":377.804304671,"data":"FRAME 106/240 done\n"}
+,{"stream_name":"stdout","time":382.934361742,"data":"05:37.041  render           | Saved: '/tmp/frames/frame_0107.png'\n"}
+,{"stream_name":"stdout","time":382.934411255,"data":"FRAME 107/240 done\n"}
+,{"stream_name":"stdout","time":388.1635446,"data":"05:42.271  render           | Saved: '/tmp/frames/frame_0108.png'\n"}
+,{"stream_name":"stdout","time":388.163646509,"data":"FRAME 108/240 done\n"}
+,{"stream_name":"stdout","time":393.381147372,"data":"05:47.488  render           | Saved: '/tmp/frames/frame_0109.png'\n"}
+,{"stream_name":"stdout","time":393.381358251,"data":"FRAME 109/240 done\n"}
+,{"stream_name":"stdout","time":398.562854945,"data":"05:52.670  render           | Saved: '/tmp/frames/frame_0110.png'\n"}
+,{"stream_name":"stdout","time":398.562980101,"data":"FRAME 110/240 done\n"}
+,{"stream_name":"stdout","time":403.911142108,"data":"05:58.018  render           | Saved: '/tmp/frames/frame_0111.png'\n"}
+,{"stream_name":"stdout","time":403.911280928,"data":"FRAME 111/240 done\n"}
+,{"stream_name":"stdout","time":409.37162338,"data":"06:03.479  render           | Saved: '/tmp/frames/frame_0112.png'\n"}
+,{"stream_name":"stdout","time":409.371941586,"data":"FRAME 112/240 done\n"}
+,{"stream_name":"stdout","time":414.916736038,"data":"06:09.024  render           | Saved: '/tmp/frames/frame_0113.png'\n"}
+,{"stream_name":"stdout","time":414.916959497,"data":"FRAME 113/240 done\n"}
+,{"stream_name":"stdout","time":420.536110237,"data":"06:14.643  render           | Saved: '/tmp/frames/frame_0114.png'\n"}
+,{"stream_name":"stdout","time":420.536317246,"data":"FRAME 114/240 done\n"}
+,{"stream_name":"stdout","time":426.150931507,"data":"06:20.258  render           | Saved: '/tmp/frames/frame_0115.png'\n"}
+,{"stream_name":"stdout","time":426.151092291,"data":"FRAME 115/240 done\n"}
+,{"stream_name":"stdout","time":431.788446017,"data":"06:25.896  render           | Saved: '/tmp/frames/frame_0116.png'\n"}
+,{"stream_name":"stdout","time":431.788699182,"data":"FRAME 116/240 done\n"}
+,{"stream_name":"stdout","time":437.360983168,"data":"06:31.468  render           | Saved: '/tmp/frames/frame_0117.png'\n"}
+,{"stream_name":"stdout","time":437.36101775,"data":"FRAME 117/240 done\n"}
+,{"stream_name":"stdout","time":442.869369445,"data":"06:36.976  render           | Saved: '/tmp/frames/frame_0118.png'\n"}
+,{"stream_name":"stdout","time":442.869418281,"data":"FRAME 118/240 done\n"}
+,{"stream_name":"stdout","time":448.402286221,"data":"06:42.509  render           | Saved: '/tmp/frames/frame_0119.png'\n"}
+,{"stream_name":"stdout","time":448.40258682,"data":"FRAME 119/240 done\n"}
+,{"stream_name":"stdout","time":453.803538276,"data":"06:47.911  render           | Saved: '/tmp/frames/frame_0120.png'\n"}
+,{"stream_name":"stdout","time":453.803757584,"data":"FRAME 120/240 done\n"}
+,{"stream_name":"stdout","time":459.315483811,"data":"06:53.423  render           | Saved: '/tmp/frames/frame_0121.png'\n"}
+,{"stream_name":"stdout","time":459.315736192,"data":"FRAME 121/240 done\n"}
+,{"stream_name":"stdout","time":464.868203097,"data":"06:58.975  render           | Saved: '/tmp/frames/frame_0122.png'\n"}
+,{"stream_name":"stdout","time":464.868234154,"data":"FRAME 122/240 done\n"}
+,{"stream_name":"stdout","time":470.471766901,"data":"07:04.579  render           | Saved: '/tmp/frames/frame_0123.png'\n"}
+,{"stream_name":"stdout","time":470.471968453,"data":"FRAME 123/240 done\n"}
+,{"stream_name":"stdout","time":476.100080001,"data":"07:10.207  render           | Saved: '/tmp/frames/frame_0124.png'\n"}
+,{"stream_name":"stdout","time":476.100281891,"data":"FRAME 124/240 done\n"}
+,{"stream_name":"stdout","time":481.730177147,"data":"07:15.837  render           | Saved: '/tmp/frames/frame_0125.png'\n"}
+,{"stream_name":"stdout","time":481.73022153,"data":"FRAME 125/240 done\n"}
+,{"stream_name":"stdout","time":487.304975407,"data":"07:21.412  render           | Saved: '/tmp/frames/frame_0126.png'\n"}
+,{"stream_name":"stdout","time":487.305170393,"data":"FRAME 126/240 done\n"}
+,{"stream_name":"stdout","time":492.776328506,"data":"07:26.883  render           | Saved: '/tmp/frames/frame_0127.png'\n"}
+,{"stream_name":"stdout","time":492.776363985,"data":"FRAME 127/240 done\n"}
+,{"stream_name":"stdout","time":498.211883551,"data":"07:32.319  render           | Saved: '/tmp/frames/frame_0128.png'\n"}
+,{"stream_name":"stdout","time":498.212104863,"data":"FRAME 128/240 done\n"}
+,{"stream_name":"stdout","time":503.605074696,"data":"07:37.712  render           | Saved: '/tmp/frames/frame_0129.png'\n"}
+,{"stream_name":"stdout","time":503.605281032,"data":"FRAME 129/240 done\n"}
+,{"stream_name":"stdout","time":508.952341951,"data":"07:43.060  render           | Saved: '/tmp/frames/frame_0130.png'\n"}
+,{"stream_name":"stdout","time":508.952534009,"data":"FRAME 130/240 done\n"}
+,{"stream_name":"stdout","time":514.532299351,"data":"07:48.639  render           | Saved: '/tmp/frames/frame_0131.png'\n"}
+,{"stream_name":"stdout","time":514.532336454,"data":"FRAME 131/240 done\n"}
+,{"stream_name":"stdout","time":520.183039142,"data":"07:54.290  render           | Saved: '/tmp/frames/frame_0132.png'\n"}
+,{"stream_name":"stdout","time":520.184000162,"data":"FRAME 132/240 done\n"}
+,{"stream_name":"stdout","time":526.01314945,"data":"08:00.120  render           | Saved: '/tmp/frames/frame_0133.png'\n"}
+,{"stream_name":"stdout","time":526.013184837,"data":"FRAME 133/240 done\n"}
+,{"stream_name":"stdout","time":531.654026634,"data":"08:05.761  render           | Saved: '/tmp/frames/frame_0134.png'\n"}
+,{"stream_name":"stdout","time":531.654223236,"data":"FRAME 134/240 done\n"}
+,{"stream_name":"stdout","time":537.38899601,"data":"08:11.496  render           | Saved: '/tmp/frames/frame_0135.png'\n"}
+,{"stream_name":"stdout","time":537.389228699,"data":"FRAME 135/240 done\n"}
+,{"stream_name":"stdout","time":543.322276927,"data":"08:17.429  render           | Saved: '/tmp/frames/frame_0136.png'\n"}
+,{"stream_name":"stdout","time":543.322418417,"data":"FRAME 136/240 done\n"}
+,{"stream_name":"stdout","time":549.003828676,"data":"08:23.111  render           | Saved: '/tmp/frames/frame_0137.png'\n"}
+,{"stream_name":"stdout","time":549.003860079,"data":"FRAME 137/240 done\n"}
+,{"stream_name":"stdout","time":554.678427291,"data":"08:28.786  render           | Saved: '/tmp/frames/frame_0138.png'\n"}
+,{"stream_name":"stdout","time":554.678620904,"data":"FRAME 138/240 done\n"}
+,{"stream_name":"stdout","time":560.344844424,"data":"08:34.452  render           | Saved: '/tmp/frames/frame_0139.png'\n"}
+,{"stream_name":"stdout","time":560.345082597,"data":"FRAME 139/240 done\n"}
+,{"stream_name":"stdout","time":566.169690843,"data":"08:40.277  render           | Saved: '/tmp/frames/frame_0140.png'\n"}
+,{"stream_name":"stdout","time":566.169733725,"data":"FRAME 140/240 done\n"}
+,{"stream_name":"stdout","time":571.98247675,"data":"08:46.090  render           | Saved: '/tmp/frames/frame_0141.png'\n"}
+,{"stream_name":"stdout","time":571.982680313,"data":"FRAME 141/240 done\n"}
+,{"stream_name":"stdout","time":577.974625863,"data":"08:52.082  render           | Saved: '/tmp/frames/frame_0142.png'\n"}
+,{"stream_name":"stdout","time":577.974808359,"data":"FRAME 142/240 done\n"}
+,{"stream_name":"stdout","time":583.876134593,"data":"08:57.983  render           | Saved: '/tmp/frames/frame_0143.png'\n"}
+,{"stream_name":"stdout","time":583.87618838,"data":"FRAME 143/240 done\n"}
+,{"stream_name":"stdout","time":589.963530427,"data":"09:04.071  render           | Saved: '/tmp/frames/frame_0144.png'\n"}
+,{"stream_name":"stdout","time":589.963588973,"data":"FRAME 144/240 done\n"}
+,{"stream_name":"stdout","time":596.263458221,"data":"09:10.371  render           | Saved: '/tmp/frames/frame_0145.png'\n"}
+,{"stream_name":"stdout","time":596.263733752,"data":"FRAME 145/240 done\n"}
+,{"stream_name":"stdout","time":602.728829453,"data":"09:16.836  render           | Saved: '/tmp/frames/frame_0146.png'\n"}
+,{"stream_name":"stdout","time":602.728900374,"data":"FRAME 146/240 done\n"}
+,{"stream_name":"stdout","time":609.122942961,"data":"09:23.230  render           | Saved: '/tmp/frames/frame_0147.png'\n"}
+,{"stream_name":"stdout","time":609.123195024,"data":"FRAME 147/240 done\n"}
+,{"stream_name":"stdout","time":615.54596459,"data":"09:29.653  render           | Saved: '/tmp/frames/frame_0148.png'\n"}
+,{"stream_name":"stdout","time":615.546119825,"data":"FRAME 148/240 done\n"}
+,{"stream_name":"stdout","time":622.079298843,"data":"09:36.186  render           | Saved: '/tmp/frames/frame_0149.png'\n"}
+,{"stream_name":"stdout","time":622.079449147,"data":"FRAME 149/240 done\n"}
+,{"stream_name":"stdout","time":630.485471769,"data":"09:44.593  render           | Saved: '/tmp/frames/frame_0150.png'\n"}
+,{"stream_name":"stdout","time":630.485716538,"data":"FRAME 150/240 done\n"}
+,{"stream_name":"stdout","time":639.058074538,"data":"09:53.165  render           | Saved: '/tmp/frames/frame_0151.png'\n"}
+,{"stream_name":"stdout","time":639.058303544,"data":"FRAME 151/240 done\n"}
+,{"stream_name":"stdout","time":647.678819057,"data":"10:01.786  render           | Saved: '/tmp/frames/frame_0152.png'\n"}
+,{"stream_name":"stdout","time":647.67900789,"data":"FRAME 152/240 done\n"}
+,{"stream_name":"stdout","time":656.326028037,"data":"10:10.433  render           | Saved: '/tmp/frames/frame_0153.png'\n"}
+,{"stream_name":"stdout","time":656.326273304,"data":"FRAME 153/240 done\n"}
+,{"stream_name":"stdout","time":665.005748727,"data":"10:19.113  render           | Saved: '/tmp/frames/frame_0154.png'\n"}
+,{"stream_name":"stdout","time":665.00595601,"data":"FRAME 154/240 done\n"}
+,{"stream_name":"stdout","time":673.955832698,"data":"10:28.063  render           | Saved: '/tmp/frames/frame_0155.png'\n"}
+,{"stream_name":"stdout","time":673.956088959,"data":"FRAME 155/240 done\n"}
+,{"stream_name":"stdout","time":682.88868435,"data":"10:36.996  render           | Saved: '/tmp/frames/frame_0156.png'\n"}
+,{"stream_name":"stdout","time":682.888908586,"data":"FRAME 156/240 done\n"}
+,{"stream_name":"stdout","time":691.894119274,"data":"10:46.001  render           | Saved: '/tmp/frames/frame_0157.png'\n"}
+,{"stream_name":"stdout","time":691.894360648,"data":"FRAME 157/240 done\n"}
+,{"stream_name":"stdout","time":700.951237177,"data":"10:55.058  render           | Saved: '/tmp/frames/frame_0158.png'\n"}
+,{"stream_name":"stdout","time":700.951552053,"data":"FRAME 158/240 done\n"}
+,{"stream_name":"stdout","time":710.137094073,"data":"11:04.244  render           | Saved: '/tmp/frames/frame_0159.png'\n"}
+,{"stream_name":"stdout","time":710.137313671,"data":"FRAME 159/240 done\n"}
+,{"stream_name":"stdout","time":719.379919067,"data":"11:13.487  render           | Saved: '/tmp/frames/frame_0160.png'\n"}
+,{"stream_name":"stdout","time":719.380132639,"data":"FRAME 160/240 done\n"}
+,{"stream_name":"stdout","time":728.609718851,"data":"11:22.717  render           | Saved: '/tmp/frames/frame_0161.png'\n"}
+,{"stream_name":"stdout","time":728.609963739,"data":"FRAME 161/240 done\n"}
+,{"stream_name":"stdout","time":738.11437641,"data":"11:32.222  render           | Saved: '/tmp/frames/frame_0162.png'\n"}
+,{"stream_name":"stdout","time":738.114642279,"data":"FRAME 162/240 done\n"}
+,{"stream_name":"stdout","time":747.575749271,"data":"11:41.683  render           | Saved: '/tmp/frames/frame_0163.png'\n"}
+,{"stream_name":"stdout","time":747.576025329,"data":"FRAME 163/240 done\n"}
+,{"stream_name":"stdout","time":757.093902467,"data":"11:51.201  render           | Saved: '/tmp/frames/frame_0164.png'\n"}
+,{"stream_name":"stdout","time":757.094121819,"data":"FRAME 164/240 done\n"}
+,{"stream_name":"stdout","time":766.587173926,"data":"12:00.694  render           | Saved: '/tmp/frames/frame_0165.png'\n"}
+,{"stream_name":"stdout","time":766.587387651,"data":"FRAME 165/240 done\n"}
+,{"stream_name":"stdout","time":776.086201212,"data":"12:10.193  render           | Saved: '/tmp/frames/frame_0166.png'\n"}
+,{"stream_name":"stdout","time":776.086488021,"data":"FRAME 166/240 done\n"}
+,{"stream_name":"stdout","time":785.563416028,"data":"12:19.671  render           | Saved: '/tmp/frames/frame_0167.png'\n"}
+,{"stream_name":"stdout","time":785.563667704,"data":"FRAME 167/240 done\n"}
+,{"stream_name":"stdout","time":795.128796801,"data":"12:29.236  render           | Saved: '/tmp/frames/frame_0168.png'\n"}
+,{"stream_name":"stdout","time":795.129011809,"data":"FRAME 168/240 done\n"}
+,{"stream_name":"stdout","time":804.595636347,"data":"12:38.703  render           | Saved: '/tmp/frames/frame_0169.png'\n"}
+,{"stream_name":"stdout","time":804.595809508,"data":"FRAME 169/240 done\n"}
+,{"stream_name":"stdout","time":814.051731389,"data":"12:48.159  render           | Saved: '/tmp/frames/frame_0170.png'\n"}
+,{"stream_name":"stdout","time":814.051997507,"data":"FRAME 170/240 done\n"}
+,{"stream_name":"stdout","time":823.580834385,"data":"12:57.688  render           | Saved: '/tmp/frames/frame_0171.png'\n"}
+,{"stream_name":"stdout","time":823.581084159,"data":"FRAME 171/240 done\n"}
+,{"stream_name":"stdout","time":833.462060464,"data":"13:07.569  render           | Saved: '/tmp/frames/frame_0172.png'\n"}
+,{"stream_name":"stdout","time":833.462290828,"data":"FRAME 172/240 done\n"}
+,{"stream_name":"stdout","time":843.415827211,"data":"13:17.523  render           | Saved: '/tmp/frames/frame_0173.png'\n"}
+,{"stream_name":"stdout","time":843.416066832,"data":"FRAME 173/240 done\n"}
+,{"stream_name":"stdout","time":853.347695338,"data":"13:27.455  render           | Saved: '/tmp/frames/frame_0174.png'\n"}
+,{"stream_name":"stdout","time":853.347938738,"data":"FRAME 174/240 done\n"}
+,{"stream_name":"stdout","time":863.230396667,"data":"13:37.338  render           | Saved: '/tmp/frames/frame_0175.png'\n"}
+,{"stream_name":"stdout","time":863.230638622,"data":"FRAME 175/240 done\n"}
+,{"stream_name":"stdout","time":873.147995424,"data":"13:47.255  render           | Saved: '/tmp/frames/frame_0176.png'\n"}
+,{"stream_name":"stdout","time":873.148273746,"data":"FRAME 176/240 done\n"}
+,{"stream_name":"stdout","time":883.004465595,"data":"13:57.112  render           | Saved: '/tmp/frames/frame_0177.png'\n"}
+,{"stream_name":"stdout","time":883.004678957,"data":"FRAME 177/240 done\n"}
+,{"stream_name":"stdout","time":892.944160689,"data":"14:07.051  render           | Saved: '/tmp/frames/frame_0178.png'\n"}
+,{"stream_name":"stdout","time":892.944398786,"data":"FRAME 178/240 done\n"}
+,{"stream_name":"stdout","time":902.876053668,"data":"14:16.983  render           | Saved: '/tmp/frames/frame_0179.png'\n"}
+,{"stream_name":"stdout","time":902.876157318,"data":"FRAME 179/240 done\n"}
+,{"stream_name":"stdout","time":913.199457666,"data":"14:27.307  render           | Saved: '/tmp/frames/frame_0180.png'\n"}
+,{"stream_name":"stdout","time":913.199678672,"data":"FRAME 180/240 done\n"}
+,{"stream_name":"stdout","time":923.553271684,"data":"14:37.660  render           | Saved: '/tmp/frames/frame_0181.png'\n"}
+,{"stream_name":"stdout","time":923.553475058,"data":"FRAME 181/240 done\n"}
+,{"stream_name":"stdout","time":933.946825671,"data":"14:48.054  render           | Saved: '/tmp/frames/frame_0182.png'\n"}
+,{"stream_name":"stdout","time":933.947060099,"data":"FRAME 182/240 done\n"}
+,{"stream_name":"stdout","time":944.36745619,"data":"14:58.475  render           | Saved: '/tmp/frames/frame_0183.png'\n"}
+,{"stream_name":"stdout","time":944.367666686,"data":"FRAME 183/240 done\n"}
+,{"stream_name":"stdout","time":954.783918373,"data":"15:08.891  render           | Saved: '/tmp/frames/frame_0184.png'\n"}
+,{"stream_name":"stdout","time":954.78415436,"data":"FRAME 184/240 done\n"}
+,{"stream_name":"stdout","time":965.244843432,"data":"15:19.352  render           | Saved: '/tmp/frames/frame_0185.png'\n"}
+,{"stream_name":"stdout","time":965.245113191,"data":"FRAME 185/240 done\n"}
+,{"stream_name":"stdout","time":975.814056905,"data":"15:29.921  render           | Saved: '/tmp/frames/frame_0186.png'\n"}
+,{"stream_name":"stdout","time":975.81433082,"data":"FRAME 186/240 done\n"}
+,{"stream_name":"stdout","time":986.350551088,"data":"15:40.458  render           | Saved: '/tmp/frames/frame_0187.png'\n"}
+,{"stream_name":"stdout","time":986.350774136,"data":"FRAME 187/240 done\n"}
+,{"stream_name":"stdout","time":996.926555051,"data":"15:51.034  render           | Saved: '/tmp/frames/frame_0188.png'\n"}
+,{"stream_name":"stdout","time":996.92675265,"data":"FRAME 188/240 done\n"}
+,{"stream_name":"stdout","time":1007.56144958,"data":"16:01.669  render           | Saved: '/tmp/frames/frame_0189.png'\n"}
+,{"stream_name":"stdout","time":1007.561707617,"data":"FRAME 189/240 done\n"}
+,{"stream_name":"stdout","time":1018.221805049,"data":"16:12.329  render           | Saved: '/tmp/frames/frame_0190.png'\n"}
+,{"stream_name":"stdout","time":1018.222067604,"data":"FRAME 190/240 done\n"}
+,{"stream_name":"stdout","time":1028.957399471,"data":"16:23.065  render           | Saved: '/tmp/frames/frame_0191.png'\n"}
+,{"stream_name":"stdout","time":1028.957633614,"data":"FRAME 191/240 done\n"}
+,{"stream_name":"stdout","time":1039.770766324,"data":"16:33.878  render           | Saved: '/tmp/frames/frame_0192.png'\n"}
+,{"stream_name":"stdout","time":1039.771017843,"data":"FRAME 192/240 done\n"}
+,{"stream_name":"stdout","time":1050.740291425,"data":"16:44.847  render           | Saved: '/tmp/frames/frame_0193.png'\n"}
+,{"stream_name":"stdout","time":1050.740532429,"data":"FRAME 193/240 done\n"}
+,{"stream_name":"stdout","time":1061.870718046,"data":"16:55.978  render           | Saved: '/tmp/frames/frame_0194.png'\n"}
+,{"stream_name":"stdout","time":1061.870910627,"data":"FRAME 194/240 done\n"}
+,{"stream_name":"stdout","time":1072.893026275,"data":"17:07.000  render           | Saved: '/tmp/frames/frame_0195.png'\n"}
+,{"stream_name":"stdout","time":1072.893147317,"data":"FRAME 195/240 done\n"}
+,{"stream_name":"stdout","time":1083.86646666,"data":"17:17.974  render           | Saved: '/tmp/frames/frame_0196.png'\n"}
+,{"stream_name":"stdout","time":1083.866661814,"data":"FRAME 196/240 done\n"}
+,{"stream_name":"stdout","time":1095.027842318,"data":"17:29.135  render           | Saved: '/tmp/frames/frame_0197.png'\n"}
+,{"stream_name":"stdout","time":1095.028086,"data":"FRAME 197/240 done\n"}
+,{"stream_name":"stdout","time":1106.167157583,"data":"17:40.274  render           | Saved: '/tmp/frames/frame_0198.png'\n"}
+,{"stream_name":"stdout","time":1106.16740034,"data":"FRAME 198/240 done\n"}
+,{"stream_name":"stdout","time":1117.206076343,"data":"17:51.313  render           | Saved: '/tmp/frames/frame_0199.png'\n"}
+,{"stream_name":"stdout","time":1117.206332562,"data":"FRAME 199/240 done\n"}
+,{"stream_name":"stdout","time":1128.280241242,"data":"18:02.387  render           | Saved: '/tmp/frames/frame_0200.png'\n"}
+,{"stream_name":"stdout","time":1128.280469372,"data":"FRAME 200/240 done\n"}
+,{"stream_name":"stdout","time":1139.290412064,"data":"18:13.398  render           | Saved: '/tmp/frames/frame_0201.png'\n"}
+,{"stream_name":"stdout","time":1139.290600798,"data":"FRAME 201/240 done\n"}
+,{"stream_name":"stdout","time":1150.273213815,"data":"18:24.380  render           | Saved: '/tmp/frames/frame_0202.png'\n"}
+,{"stream_name":"stdout","time":1150.27349422,"data":"FRAME 202/240 done\n"}
+,{"stream_name":"stdout","time":1161.165386471,"data":"18:35.273  render           | Saved: '/tmp/frames/frame_0203.png'\n"}
+,{"stream_name":"stdout","time":1161.165570128,"data":"FRAME 203/240 done\n"}
+,{"stream_name":"stdout","time":1172.037615686,"data":"18:46.145  render           | Saved: '/tmp/frames/frame_0204.png'\n"}
+,{"stream_name":"stdout","time":1172.037811063,"data":"FRAME 204/240 done\n"}
+,{"stream_name":"stdout","time":1182.900452689,"data":"18:57.008  render           | Saved: '/tmp/frames/frame_0205.png'\n"}
+,{"stream_name":"stdout","time":1182.900704846,"data":"FRAME 205/240 done\n"}
+,{"stream_name":"stdout","time":1193.714953522,"data":"19:07.822  render           | Saved: '/tmp/frames/frame_0206.png'\n"}
+,{"stream_name":"stdout","time":1193.715162471,"data":"FRAME 206/240 done\n"}
+,{"stream_name":"stdout","time":1204.526153837,"data":"19:18.633  render           | Saved: '/tmp/frames/frame_0207.png'\n"}
+,{"stream_name":"stdout","time":1204.526376354,"data":"FRAME 207/240 done\n"}
+,{"stream_name":"stdout","time":1215.277536926,"data":"19:29.385  render           | Saved: '/tmp/frames/frame_0208.png'\n"}
+,{"stream_name":"stdout","time":1215.277734765,"data":"FRAME 208/240 done\n"}
+,{"stream_name":"stdout","time":1225.993379172,"data":"19:40.101  render           | Saved: '/tmp/frames/frame_0209.png'\n"}
+,{"stream_name":"stdout","time":1225.993585808,"data":"FRAME 209/240 done\n"}
+,{"stream_name":"stdout","time":1236.673730186,"data":"19:50.781  render           | Saved: '/tmp/frames/frame_0210.png'\n"}
+,{"stream_name":"stdout","time":1236.673962364,"data":"FRAME 210/240 done\n"}
+,{"stream_name":"stdout","time":1247.363557091,"data":"20:01.471  render           | Saved: '/tmp/frames/frame_0211.png'\n"}
+,{"stream_name":"stdout","time":1247.363774923,"data":"FRAME 211/240 done\n"}
+,{"stream_name":"stdout","time":1258.016623103,"data":"20:12.124  render           | Saved: '/tmp/frames/frame_0212.png'\n"}
+,{"stream_name":"stdout","time":1258.016878629,"data":"FRAME 212/240 done\n"}
+,{"stream_name":"stdout","time":1268.673139559,"data":"20:22.780  render           | Saved: '/tmp/frames/frame_0213.png'\n"}
+,{"stream_name":"stdout","time":1268.673387026,"data":"FRAME 213/240 done\n"}
+,{"stream_name":"stdout","time":1279.295647548,"data":"20:33.403  render           | Saved: '/tmp/frames/frame_0214.png'\n"}
+,{"stream_name":"stdout","time":1279.295847894,"data":"FRAME 214/240 done\n"}
+,{"stream_name":"stdout","time":1289.976674424,"data":"20:44.084  render           | Saved: '/tmp/frames/frame_0215.png'\n"}
+,{"stream_name":"stdout","time":1289.976894698,"data":"FRAME 215/240 done\n"}
+,{"stream_name":"stdout","time":1300.679327378,"data":"20:54.787  render           | Saved: '/tmp/frames/frame_0216.png'\n"}
+,{"stream_name":"stdout","time":1300.679577747,"data":"FRAME 216/240 done\n"}
+,{"stream_name":"stdout","time":1311.379438491,"data":"21:05.487  render           | Saved: '/tmp/frames/frame_0217.png'\n"}
+,{"stream_name":"stdout","time":1311.37968538,"data":"FRAME 217/240 done\n"}
+,{"stream_name":"stdout","time":1322.025233711,"data":"21:16.132  render           | Saved: '/tmp/frames/frame_0218.png'\n"}
+,{"stream_name":"stdout","time":1322.025420937,"data":"FRAME 218/240 done\n"}
+,{"stream_name":"stdout","time":1332.644312843,"data":"21:26.751  render           | Saved: '/tmp/frames/frame_0219.png'\n"}
+,{"stream_name":"stdout","time":1332.64445276,"data":"FRAME 219/240 done\n"}
+,{"stream_name":"stdout","time":1343.23989016,"data":"21:37.347  render           | Saved: '/tmp/frames/frame_0220.png'\n"}
+,{"stream_name":"stdout","time":1343.240150315,"data":"FRAME 220/240 done\n"}
+,{"stream_name":"stdout","time":1353.867052187,"data":"21:47.974  render           | Saved: '/tmp/frames/frame_0221.png'\n"}
+,{"stream_name":"stdout","time":1353.867312513,"data":"FRAME 221/240 done\n"}
+,{"stream_name":"stdout","time":1364.516383742,"data":"21:58.624  render           | Saved: '/tmp/frames/frame_0222.png'\n"}
+,{"stream_name":"stdout","time":1364.516673969,"data":"FRAME 222/240 done\n"}
+,{"stream_name":"stdout","time":1375.212645785,"data":"22:09.320  render           | Saved: '/tmp/frames/frame_0223.png'\n"}
+,{"stream_name":"stdout","time":1375.212882996,"data":"FRAME 223/240 done\n"}
+,{"stream_name":"stdout","time":1385.976215009,"data":"22:20.083  render           | Saved: '/tmp/frames/frame_0224.png'\n"}
+,{"stream_name":"stdout","time":1385.976456187,"data":"FRAME 224/240 done\n"}
+,{"stream_name":"stdout","time":1396.7934795850001,"data":"22:30.901  render           | Saved: '/tmp/frames/frame_0225.png'\n"}
+,{"stream_name":"stdout","time":1396.793662013,"data":"FRAME 225/240 done\n"}
+,{"stream_name":"stdout","time":1407.597352506,"data":"22:41.705  render           | Saved: '/tmp/frames/frame_0226.png'\n"}
+,{"stream_name":"stdout","time":1407.597588701,"data":"FRAME 226/240 done\n"}
+,{"stream_name":"stdout","time":1418.495213337,"data":"22:52.602  render           | Saved: '/tmp/frames/frame_0227.png'\n"}
+,{"stream_name":"stdout","time":1418.495424079,"data":"FRAME 227/240 done\n"}
+,{"stream_name":"stdout","time":1429.39557946,"data":"23:03.503  render           | Saved: '/tmp/frames/frame_0228.png'\n"}
+,{"stream_name":"stdout","time":1429.395933403,"data":"FRAME 228/240 done\n"}
+,{"stream_name":"stdout","time":1440.271236107,"data":"23:14.378  render           | Saved: '/tmp/frames/frame_0229.png'\n"}
+,{"stream_name":"stdout","time":1440.271429552,"data":"FRAME 229/240 done\n"}
+,{"stream_name":"stdout","time":1451.162984784,"data":"23:25.270  render           | Saved: '/tmp/frames/frame_0230.png'\n"}
+,{"stream_name":"stdout","time":1451.163215678,"data":"FRAME 230/240 done\n"}
+,{"stream_name":"stdout","time":1461.935881165,"data":"23:36.043  render           | Saved: '/tmp/frames/frame_0231.png'\n"}
+,{"stream_name":"stdout","time":1461.936120333,"data":"FRAME 231/240 done\n"}
+,{"stream_name":"stdout","time":1472.583200762,"data":"23:46.690  render           | Saved: '/tmp/frames/frame_0232.png'\n"}
+,{"stream_name":"stdout","time":1472.583401778,"data":"FRAME 232/240 done\n"}
+,{"stream_name":"stdout","time":1483.152800998,"data":"23:57.260  render           | Saved: '/tmp/frames/frame_0233.png'\n"}
+,{"stream_name":"stdout","time":1483.153082793,"data":"FRAME 233/240 done\n"}
+,{"stream_name":"stdout","time":1493.639510644,"data":"24:07.747  render           | Saved: '/tmp/frames/frame_0234.png'\n"}
+,{"stream_name":"stdout","time":1493.639710686,"data":"FRAME 234/240 done\n"}
+,{"stream_name":"stdout","time":1504.195683722,"data":"24:18.303  render           | Saved: '/tmp/frames/frame_0235.png'\n"}
+,{"stream_name":"stdout","time":1504.19592966,"data":"FRAME 235/240 done\n"}
+,{"stream_name":"stdout","time":1514.73927221,"data":"24:28.846  render           | Saved: '/tmp/frames/frame_0236.png'\n"}
+,{"stream_name":"stdout","time":1514.739462254,"data":"FRAME 236/240 done\n"}
+,{"stream_name":"stdout","time":1525.268936163,"data":"24:39.376  render           | Saved: '/tmp/frames/frame_0237.png'\n"}
+,{"stream_name":"stdout","time":1525.269183728,"data":"FRAME 237/240 done\n"}
+,{"stream_name":"stdout","time":1535.822694328,"data":"24:49.930  render           | Saved: '/tmp/frames/frame_0238.png'\n"}
+,{"stream_name":"stdout","time":1535.822892597,"data":"FRAME 238/240 done\n"}
+,{"stream_name":"stdout","time":1546.382949047,"data":"25:00.490  render           | Saved: '/tmp/frames/frame_0239.png'\n"}
+,{"stream_name":"stdout","time":1546.383163392,"data":"FRAME 239/240 done\n"}
+,{"stream_name":"stdout","time":1557.017652794,"data":"25:11.125  render           | Saved: '/tmp/frames/frame_0240.png'\n"}
+,{"stream_name":"stdout","time":1557.017896861,"data":"FRAME 240/240 done\n"}
+,{"stream_name":"stdout","time":1557.334793076,"data":"Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)\n"}
+,{"stream_name":"stdout","time":1557.343784727,"data":"\n"}
+,{"stream_name":"stdout","time":1557.343805111,"data":"Blender quit\n"}
+,{"stream_name":"stderr","time":1557.745176577,"data":"ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers\n"}
+,{"stream_name":"stderr","time":1557.745216399,"data":"  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)\n"}
+,{"stream_name":"stderr","time":1557.74522739,"data":"  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared\n"}
+,{"stream_name":"stderr","time":1557.756510144,"data":"  libavutil      58. 29.100 / 58. 29.100\n"}
+,{"stream_name":"stderr","time":1557.756670713,"data":"  libavcodec     60. 31.102 / 60. 31.102\n"}
+,{"stream_name":"stderr","time":1557.756836483,"data":"  libavformat    60. 16.100 / 60. 16.100\n"}
+,{"stream_name":"stderr","time":1557.757012111,"data":"  libavdevice    60.  3.100 / 60.  3.100\n"}
+,{"stream_name":"stderr","time":1557.757164505,"data":"  libavfilter     9. 12.100 /  9. 12.100\n"}
+,{"stream_name":"stderr","time":1557.757548911,"data":"  libswscale      7.  5.100 /  7.  5.100\n"}
+,{"stream_name":"stderr","time":1557.757559265,"data":"  libswresample   4. 12.100 /  4. 12.100\n"}
+,{"stream_name":"stderr","time":1557.75756507,"data":"  libpostproc    57.  3.100 / 57.  3.100\n"}
+,{"stream_name":"stderr","time":1557.870390016,"data":"Input #0, image2, from '/tmp/frames/frame_%04d.png':\n"}
+,{"stream_name":"stderr","time":1557.870409612,"data":"  Duration: 00:00:10.00, start: 0.000000, bitrate: N/A\n"}
+,{"stream_name":"stderr","time":1557.870989406,"data":"  Stream #0:0: Video: png, rgba(pc, gbr/bt709/iec61966-2-1), 1920x1080 [SAR 2834:2834 DAR 16:9], 24 fps, 24 tbr, 24 tbn\n"}
+,{"stream_name":"stderr","time":1557.881748624,"data":"Stream mapping:\n"}
+,{"stream_name":"stderr","time":1557.881766129,"data":"  Stream #0:0 -\u003e #0:0 (png (native) -\u003e h264 (libx264))\n"}
+,{"stream_name":"stderr","time":1557.881771892,"data":"Press [q] to stop, [?] for help\n"}
+,{"stream_name":"stderr","time":1558.013835027,"data":"[libx264 @ 0x5b637bf8b140] using SAR=1/1\n"}
+,{"stream_name":"stderr","time":1558.014664974,"data":"[libx264 @ 0x5b637bf8b140] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2 AVX512\n"}
+,{"stream_name":"stderr","time":1558.019161517,"data":"[libx264 @ 0x5b637bf8b140] profile High, level 4.0, 4:2:0, 8-bit\n"}
+,{"stream_name":"stderr","time":1558.019956318,"data":"[libx264 @ 0x5b637bf8b140] 264 - core 164 r3108 31e19f9 - H.264/MPEG-4 AVC codec - Copyleft 2003-2023 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=6 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=24 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00\n"}
+,{"stream_name":"stderr","time":1558.022333752,"data":"Output #0, mp4, to '/tmp/repo/output/video.mp4':\n"}
+,{"stream_name":"stderr","time":1558.022344158,"data":"  Metadata:\n"}
+,{"stream_name":"stderr","time":1558.022348108,"data":"    encoder         : Lavf60.16.100\n"}
+,{"stream_name":"stderr","time":1558.022366734,"data":"  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, unknown/bt709/iec61966-2-1, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 24 fps, 12288 tbn\n"}
+,{"stream_name":"stderr","time":1558.022434334,"data":"    Metadata:\n"}
+,{"stream_name":"stderr","time":1558.02243721,"data":"      encoder         : Lavc60.31.102 libx264\n"}
+,{"stream_name":"stderr","time":1558.022439769,"data":"    Side data:\n"}
+,{"stream_name":"stderr","time":1558.022443035,"data":"      cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A\n"}
+,{"stream_name":"stderr","time":1580.902467271,"data":"frame=    0 fps=0.0 q=0.0 size=       0kB time=N/A bitrate=N/A speed=N/A    \rframe=    0 fps=0.0 q=0.0 size=       0kB time=N/A bitrate=N/A speed=N/A    \rframe=    0 fps=0.0 q=0.0 size=       0kB time=N/A bitrate=N/A speed=N/A    \rframe=    0 fps=0.0 q=0.0 size=       0kB time=N/A bitrate=N/A speed=N/A    \rframe=    7 fps=3.3 q=23.0 size=       0kB time=00:00:00.20 bitrate=   1.8kbits/s speed=0.0968x    \rframe=   15 fps=5.7 q=23.0 size=       0kB time=00:00:00.54 bitrate=   0.7kbits/s speed=0.204x    \rframe=   21 fps=6.6 q=23.0 size=       0kB time=00:00:00.79 bitrate=   0.5kbits/s speed=0.249x    \rframe=   31 fps=8.3 q=23.0 size=     256kB time=00:00:01.16 bitrate=1797.9kbits/s speed=0.313x    \rframe=   37 fps=8.7 q=23.0 size=     256kB time=00:00:01.45 bitrate=1438.3kbits/s speed=0.343x    \rframe=   44 fps=9.2 q=23.0 size=     512kB time=00:00:01.75 bitrate=2397.0kbits/s speed=0.367x    \rframe=   50 fps=9.5 q=23.0 size=     768kB time=00:00:02.00 bitrate=3145.9kbits/s speed=0.379x    \rframe=   57 fps=9.8 q=23.0 size=     768kB time=00:00:02.29 bitrate=2745.5kbits/s speed=0.393x    \rframe=   65 fps= 10 q=23.0 size=    1024kB time=00:00:02.62 bitrate=3195.8kbits/s speed=0.407x    \rframe=   73 fps= 10 q=23.0 size=    1280kB time=00:00:02.95 bitrate=3544.6kbits/s speed=0.418x    \rframe=   82 fps= 11 q=23.0 size=    1792kB time=00:00:03.29 bitrate=4459.9kbits/s speed=0.427x    \rframe=   88 fps= 11 q=23.0 size=    2048kB time=00:00:03.58 bitrate=4682.1kbits/s speed=0.436x    \rframe=   93 fps= 11 q=23.0 size=    2048kB time=00:00:03.79 bitrate=4424.9kbits/s speed=0.434x    \rframe=  100 fps= 11 q=23.0 size=    2560kB time=00:00:04.04 bitrate=5188.9kbits/s speed=0.436x    \rframe=  106 fps= 11 q=23.0 size=    2816kB time=00:00:04.33 bitrate=5323.6kbits/s speed=0.438x    \rframe=  112 fps= 11 q=23.0 size=    3072kB time=00:00:04.58 bitrate=5490.8kbits/s speed=0.441x    \rframe=  119 fps= 11 q=23.0 size=    3328kB time=00:00:04.83 bitrate=5640.7kbits/s speed=0.441x    \rframe=  125 fps= 11 q=23.0 size=    3584kB time=00:00:05.12 bitrate=5728.9kbits/s speed=0.439x    \rframe=  132 fps= 11 q=23.0 size=    3840kB time=00:00:05.41 bitrate=5807.6kbits/s speed=0.444x    \rframe=  139 fps= 11 q=23.0 size=    4096kB time=00:00:05.66 bitrate=5921.4kbits/s speed=0.441x    \rframe=  142 fps= 11 q=23.0 size=    4352kB time=00:00:05.83 bitrate=6111.8kbits/s speed=0.436x    \rframe=  149 fps= 11 q=23.0 size=    4608kB time=00:00:06.12 bitrate=6163.1kbits/s speed=0.434x    \rframe=  154 fps= 10 q=23.0 size=    5376kB time=00:00:06.33 bitrate=6953.8kbits/s speed=0.431x    \rframe=  159 fps= 10 q=23.0 size=    5888kB time=00:00:06.50 bitrate=7420.8kbits/s speed=0.427x    \rframe=  163 fps= 10 q=23.0 size=    6400kB time=00:00:06.70 bitrate=7815.5kbits/s speed=0.424x    \rframe=  169 fps= 10 q=23.0 size=    6912kB time=00:00:06.91 bitrate=8186.5kbits/s speed=0.424x    \rframe=  171 fps= 10 q=23.0 size=    7168kB time=00:00:07.04 bitrate=8339.0kbits/s speed=0.418x    \rframe=  177 fps= 10 q=23.0 size=    7936kB time=00:00:07.29 bitrate=8915.9kbits/s speed=0.416x    \rframe=  182 fps= 10 q=23.0 size=    8448kB time=00:00:07.50 bitrate=9227.5kbits/s speed=0.415x    \rframe=  186 fps= 10 q=23.0 size=    8960kB time=00:00:07.62 bitrate=9626.3kbits/s speed=0.408x    \r[mp4 @ 0x5b637bf8a1c0] Starting second pass: moving the moov atom to the beginning of the file\n"}
+,{"stream_name":"stderr","time":1580.907791431,"data":"[out#0/mp4 @ 0x5b637bf8a680] video:15304kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 0.024510%\n"}
+,{"stream_name":"stderr","time":1580.907808101,"data":"frame=  240 fps= 10 q=-1.0 Lsize=   15308kB time=00:00:09.87 bitrate=12698.7kbits/s speed=0.429x    \n"}
+,{"stream_name":"stderr","time":1580.908718739,"data":"[libx264 @ 0x5b637bf8b140] frame I:1     Avg QP: 8.08  size: 60233\n"}
+,{"stream_name":"stderr","time":1580.90873367,"data":"[libx264 @ 0x5b637bf8b140] frame P:74    Avg QP:14.24  size: 88287\n"}
+,{"stream_name":"stderr","time":1580.908738545,"data":"[libx264 @ 0x5b637bf8b140] frame B:165   Avg QP:19.05  size: 55012\n"}
+,{"stream_name":"stderr","time":1580.908751835,"data":"[libx264 @ 0x5b637bf8b140] consecutive B-frames:  5.8%  4.2% 10.0% 80.0%\n"}
+,{"stream_name":"stderr","time":1580.908756473,"data":"[libx264 @ 0x5b637bf8b140] mb I  I16..4: 40.8% 54.6%  4.5%\n"}
+,{"stream_name":"stderr","time":1580.908760664,"data":"[libx264 @ 0x5b637bf8b140] mb P  I16..4:  1.8%  5.6%  4.3%  P16..4: 21.2%  7.0%  6.1%  0.0%  0.0%    skip:54.1%\n"}
+,{"stream_name":"stderr","time":1580.908764571,"data":"[libx264 @ 0x5b637bf8b140] mb B  I16..4:  0.2%  1.8%  1.4%  B16..8: 23.0%  3.8%  1.9%  direct: 4.6%  skip:63.4%  L0:37.8% L1:45.7% BI:16.5%\n"}
+,{"stream_name":"stderr","time":1580.908768349,"data":"[libx264 @ 0x5b637bf8b140] 8x8 transform intra:50.2% inter:52.2%\n"}
+,{"stream_name":"stderr","time":1580.908771977,"data":"[libx264 @ 0x5b637bf8b140] coded y,uvDC,uvAC intra: 86.9% 59.0% 33.9% inter: 13.8% 6.1% 1.0%\n"}
+,{"stream_name":"stderr","time":1580.908787704,"data":"[libx264 @ 0x5b637bf8b140] i16 v,h,dc,p: 26% 12% 11% 51%\n"}
+,{"stream_name":"stderr","time":1580.90879145,"data":"[libx264 @ 0x5b637bf8b140] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 11% 37%  5%  5%  7%  6%  7%  6%\n"}
+,{"stream_name":"stderr","time":1580.908795119,"data":"[libx264 @ 0x5b637bf8b140] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 13% 20%  8%  8% 10%  7% 10%  7%\n"}
+,{"stream_name":"stderr","time":1580.908798741,"data":"[libx264 @ 0x5b637bf8b140] i8c dc,h,v,p: 53% 19% 22%  7%\n"}
+,{"stream_name":"stderr","time":1580.908802986,"data":"[libx264 @ 0x5b637bf8b140] Weighted P-Frames: Y:0.0% UV:0.0%\n"}
+,{"stream_name":"stderr","time":1580.908806566,"data":"[libx264 @ 0x5b637bf8b140] ref P L0: 60.0%  7.4% 22.1% 10.4%\n"}
+,{"stream_name":"stderr","time":1580.908810007,"data":"[libx264 @ 0x5b637bf8b140] ref B L0: 85.0% 12.0%  3.0%\n"}
+,{"stream_name":"stderr","time":1580.908813519,"data":"[libx264 @ 0x5b637bf8b140] ref B L1: 94.6%  5.4%\n"}
+,{"stream_name":"stderr","time":1580.908825402,"data":"[libx264 @ 0x5b637bf8b140] kb/s:12536.33\n"}
+,{"stream_name":"stdout","time":1580.991567949,"data":"Downloading blender-5.3.1-linux-x64.tar.xz\n"}
+,{"stream_name":"stdout","time":1580.991590617,"data":"Done: /tmp/repo/output/video.mp4\n"}
+,{"stream_name":"stderr","time":1583.695782977,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1583.695827846,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1584.048149796,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1584.048172924,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1586.306003022,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1587.450808792,"data":"[NbConvertApp] Writing 307102 bytes to __results__.html\n"}
 ]
