@@ -1,0 +1,39 @@
+studio:
+name: "Aether3D Studio"
+version: "0.1.0"
+mode: "cloud"
+
+production:
+language: "English"
+resolution:
+width: 1920
+height: 1080
+frame_rate: 24
+aspect_ratio: "16:9"
+render_engine: "BLENDER_EEVEE_NEXT"
+
+storytelling:
+narrator_enabled: true
+multiple_character_voices: true
+emotional_performance: true
+lip_sync: true
+
+characters:
+maintain_visual_consistency: true
+maintain_voice_consistency: true
+original_assets_only: true
+
+audio:
+dialogue: true
+narrator: true
+sound_effects: true
+background_music: false
+
+render:
+cloud_rendering: true
+local_rendering: false
+output_format: "mp4"
+
+budget:
+prioritize_free_services: true
+paid_services_require_approval: true
