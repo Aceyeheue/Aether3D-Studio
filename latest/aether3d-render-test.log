@@ -1,81 +1,115 @@
-[{"stream_name":"stdout","time":1.210135143,"data":"Fri Jan  1 22:45:04 2027       \n"}
-,{"stream_name":"stdout","time":1.210173978,"data":"+-----------------------------------------------------------------------------------------+\n"}
-,{"stream_name":"stdout","time":1.210179413,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
-,{"stream_name":"stdout","time":1.210184618,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
-,{"stream_name":"stdout","time":1.210192429,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
-,{"stream_name":"stdout","time":1.210194942,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
-,{"stream_name":"stdout","time":1.210197291,"data":"|                                         |                        |               MIG M. |\n"}
-,{"stream_name":"stdout","time":1.210199581,"data":"|=========================================+========================+======================|\n"}
-,{"stream_name":"stdout","time":1.264371692,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
-,{"stream_name":"stdout","time":1.2643902439999999,"data":"| N/A   53C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
-,{"stream_name":"stdout","time":1.264395968,"data":"|                                         |                        |                  N/A |\n"}
-,{"stream_name":"stdout","time":1.264400993,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
-,{"stream_name":"stdout","time":1.264406171,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
-,{"stream_name":"stdout","time":1.264411484,"data":"| N/A   53C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
-,{"stream_name":"stdout","time":1.264416528,"data":"|                                         |                        |                  N/A |\n"}
-,{"stream_name":"stdout","time":1.2644216990000001,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
-,{"stream_name":"stdout","time":1.265183355,"data":"\n"}
-,{"stream_name":"stdout","time":1.265194924,"data":"+-----------------------------------------------------------------------------------------+\n"}
-,{"stream_name":"stdout","time":1.265200091,"data":"| Processes:                                                                              |\n"}
-,{"stream_name":"stdout","time":1.265205361,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
-,{"stream_name":"stdout","time":1.265210846,"data":"|        ID   ID                                                               Usage      |\n"}
-,{"stream_name":"stdout","time":1.265216108,"data":"|=========================================================================================|\n"}
-,{"stream_name":"stdout","time":1.266753973,"data":"|  No running processes found                                                             |\n"}
-,{"stream_name":"stdout","time":1.26676861,"data":"+-----------------------------------------------------------------------------------------+\n"}
-,{"stream_name":"stderr","time":6.431121935,"data":"W: Skipping acquire of configured file 'main/source/Sources' as repository 'https://r2u.stat.illinois.edu/ubuntu noble InRelease' does not seem to provide it (sources.list entry misspelt?)\n"}
-,{"stream_name":"stdout","time":11.19301072,"data":"(Reading database ... \r(Reading database ... 5%\r(Reading database ... 10%\r(Reading database ... 15%\r(Reading database ... 20%\r(Reading database ... 25%\r(Reading database ... 30%\r(Reading database ... 35%\r(Reading database ... 40%\r(Reading database ... 45%\r(Reading database ... 50%\r(Reading database ... 55%\r(Reading database ... 60%\r(Reading database ... 65%\r(Reading database ... 70%\r(Reading database ... 75%\r(Reading database ... 80%\r(Reading database ... 85%\r(Reading database ... 90%\r(Reading database ... 95%\r(Reading database ... 100%\r(Reading database ... 130198 files and directories currently installed.)\r\n"}
-,{"stream_name":"stdout","time":11.197136203,"data":"Preparing to unpack .../libxi6_2%3a1.8.1-1ubuntu0.2_amd64.deb ...\r\n"}
-,{"stream_name":"stdout","time":11.234108451,"data":"Unpacking libxi6:amd64 (2:1.8.1-1ubuntu0.2) over (2:1.8.1-1build1) ...\r\n"}
-,{"stream_name":"stdout","time":11.360594208,"data":"Preparing to unpack .../libxrender-dev_1%3a0.9.10-1.1ubuntu0.1_amd64.deb ...\r\n"}
-,{"stream_name":"stdout","time":11.388486753,"data":"Unpacking libxrender-dev:amd64 (1:0.9.10-1.1ubuntu0.1) over (1:0.9.10-1.1build1) ...\r\n"}
-,{"stream_name":"stdout","time":11.534276714,"data":"Preparing to unpack .../libxrender1_1%3a0.9.10-1.1ubuntu0.1_amd64.deb ...\r\n"}
-,{"stream_name":"stdout","time":11.562750054,"data":"Unpacking libxrender1:amd64 (1:0.9.10-1.1ubuntu0.1) over (1:0.9.10-1.1build1) ...\r\n"}
-,{"stream_name":"stdout","time":11.70330651,"data":"Setting up libxi6:amd64 (2:1.8.1-1ubuntu0.2) ...\r\n"}
-,{"stream_name":"stdout","time":11.737481008,"data":"Setting up libxrender1:amd64 (1:0.9.10-1.1ubuntu0.1) ...\r\n"}
-,{"stream_name":"stdout","time":11.763699894,"data":"Setting up libxrender-dev:amd64 (1:0.9.10-1.1ubuntu0.1) ...\r\n"}
-,{"stream_name":"stdout","time":11.792023566,"data":"Processing triggers for libc-bin (2.39-0ubuntu8.9) ...\r\n"}
-,{"stream_name":"stdout","time":12.087258539,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbbbind_2_5.so.3 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":12.087322086,"data":"\r\n"}
-,{"stream_name":"stdout","time":12.087349898,"data":"/sbin/ldconfig.real: /usr/local/lib/libur_adapter_level_zero.so.0 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":12.087354698,"data":"\r\n"}
-,{"stream_name":"stdout","time":12.087424242,"data":"/sbin/ldconfig.real: /usr/local/lib/libtcm.so.1 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":12.087436672,"data":"\r\n"}
-,{"stream_name":"stdout","time":12.08750248,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbbbind.so.3 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":12.087511106000001,"data":"\r\n"}
-,{"stream_name":"stdout","time":12.087515408,"data":"/sbin/ldconfig.real: /usr/local/lib/libur_adapter_level_zero_v2.so.0 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":12.087519723,"data":"\r\n"}
-,{"stream_name":"stdout","time":12.087523474,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbbbind_2_0.so.3 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":12.087527585,"data":"\r\n"}
-,{"stream_name":"stdout","time":12.08757994,"data":"/sbin/ldconfig.real: /usr/local/lib/libur_loader.so.0 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":12.087587489,"data":"\r\n"}
-,{"stream_name":"stdout","time":12.087591604,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbb.so.12 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":12.087595138,"data":"\r\n"}
-,{"stream_name":"stdout","time":12.087598874,"data":"/sbin/ldconfig.real: /usr/local/lib/libumf.so.1 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":12.087602785,"data":"\r\n"}
-,{"stream_name":"stdout","time":12.087689473,"data":"/sbin/ldconfig.real: /usr/local/lib/libur_adapter_opencl.so.0 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":12.087749995,"data":"\r\n"}
-,{"stream_name":"stdout","time":12.08775615,"data":"/sbin/ldconfig.real: /usr/local/lib/libtcm_debug.so.1 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":12.087759781,"data":"\r\n"}
-,{"stream_name":"stdout","time":12.087763636,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbbmalloc_proxy.so.2 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":12.087767076,"data":"\r\n"}
-,{"stream_name":"stdout","time":12.087771032,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbbmalloc.so.2 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":12.08777528,"data":"\r\n"}
-,{"stream_name":"stdout","time":12.087811332,"data":"/sbin/ldconfig.real: /usr/local/lib/libhwloc.so.15 is not a symbolic link\r\n"}
-,{"stream_name":"stdout","time":12.087820874,"data":"\r\n"}
-,{"stream_name":"stderr","time":15.695035686,"data":"/tmp/repo/scripts/colab_run.py:53: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
-,{"stream_name":"stderr","time":15.695059396,"data":"  bundle.extractall(CACHE)\n"}
-,{"stream_name":"stdout","time":44.445401858,"data":"00:02.322  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library\n"}
-,{"stream_name":"stdout","time":50.510143772,"data":"00:08.387  render           | Saved: '/tmp/repo/output/render_test.png'\n"}
-,{"stream_name":"stdout","time":50.514273436,"data":"Rendering on: Tesla T4, Tesla T4\n"}
-,{"stream_name":"stdout","time":50.582207881,"data":"Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)\n"}
-,{"stream_name":"stdout","time":50.592101169,"data":"\n"}
-,{"stream_name":"stdout","time":50.592122891,"data":"Blender quit\n"}
-,{"stream_name":"stdout","time":50.664504876,"data":"Downloading blender-5.3.1-linux-x64.tar.xz\n"}
-,{"stream_name":"stdout","time":50.664532108,"data":"Done: /tmp/repo/output/render_test.png\n"}
-,{"stream_name":"stderr","time":53.085189058,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
-,{"stream_name":"stderr","time":53.085215367,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
-,{"stream_name":"stderr","time":53.385952666,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
-,{"stream_name":"stderr","time":53.385981038,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
-,{"stream_name":"stderr","time":55.264555158,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
-,{"stream_name":"stderr","time":56.31495568,"data":"[NbConvertApp] Writing 285748 bytes to __results__.html\n"}
+[{"stream_name":"stdout","time":1.679173375,"data":"Fri Jan  1 22:51:02 2027       \n"}
+,{"stream_name":"stdout","time":1.6792119890000001,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":1.6792191349999999,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":1.679222749,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.679227922,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":1.6792312919999999,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":1.679235265,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":1.679239467,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":1.750228784,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":1.750254636,"data":"| N/A   40C    P8             12W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":1.750259904,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":1.750264203,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.750268353,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":1.750272336,"data":"| N/A   37C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":1.750276311,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":1.7502804730000001,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.750847891,"data":"\n"}
+,{"stream_name":"stdout","time":1.750859599,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":1.750863783,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":1.750867666,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":1.7508713820000001,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":1.75087509,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":1.752519452,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":1.752534102,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stderr","time":6.6189338840000005,"data":"W: Skipping acquire of configured file 'main/source/Sources' as repository 'https://r2u.stat.illinois.edu/ubuntu noble InRelease' does not seem to provide it (sources.list entry misspelt?)\n"}
+,{"stream_name":"stdout","time":11.680277934,"data":"(Reading database ... \r(Reading database ... 5%\r(Reading database ... 10%\r(Reading database ... 15%\r(Reading database ... 20%\r(Reading database ... 25%\r(Reading database ... 30%\r(Reading database ... 35%\r(Reading database ... 40%\r(Reading database ... 45%\r(Reading database ... 50%\r(Reading database ... 55%\r(Reading database ... 60%\r(Reading database ... 65%\r(Reading database ... 70%\r(Reading database ... 75%\r(Reading database ... 80%\r(Reading database ... 85%\r(Reading database ... 90%\r(Reading database ... 95%\r(Reading database ... 100%\r(Reading database ... 130198 files and directories currently installed.)\r\n"}
+,{"stream_name":"stdout","time":11.684369376,"data":"Preparing to unpack .../libxi6_2%3a1.8.1-1ubuntu0.2_amd64.deb ...\r\n"}
+,{"stream_name":"stdout","time":11.725417666,"data":"Unpacking libxi6:amd64 (2:1.8.1-1ubuntu0.2) over (2:1.8.1-1build1) ...\r\n"}
+,{"stream_name":"stdout","time":11.864308806,"data":"Preparing to unpack .../libxrender-dev_1%3a0.9.10-1.1ubuntu0.1_amd64.deb ...\r\n"}
+,{"stream_name":"stdout","time":11.893424698,"data":"Unpacking libxrender-dev:amd64 (1:0.9.10-1.1ubuntu0.1) over (1:0.9.10-1.1build1) ...\r\n"}
+,{"stream_name":"stdout","time":12.051258744,"data":"Preparing to unpack .../libxrender1_1%3a0.9.10-1.1ubuntu0.1_amd64.deb ...\r\n"}
+,{"stream_name":"stdout","time":12.08097526,"data":"Unpacking libxrender1:amd64 (1:0.9.10-1.1ubuntu0.1) over (1:0.9.10-1.1build1) ...\r\n"}
+,{"stream_name":"stdout","time":12.232169541,"data":"Setting up libxi6:amd64 (2:1.8.1-1ubuntu0.2) ...\r\n"}
+,{"stream_name":"stdout","time":12.262787699,"data":"Setting up libxrender1:amd64 (1:0.9.10-1.1ubuntu0.1) ...\r\n"}
+,{"stream_name":"stdout","time":12.290914503,"data":"Setting up libxrender-dev:amd64 (1:0.9.10-1.1ubuntu0.1) ...\r\n"}
+,{"stream_name":"stdout","time":12.32099236,"data":"Processing triggers for libc-bin (2.39-0ubuntu8.9) ...\r\n"}
+,{"stream_name":"stdout","time":12.782943077,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbbbind_2_5.so.3 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":12.78296937,"data":"\r\n"}
+,{"stream_name":"stdout","time":12.782974977,"data":"/sbin/ldconfig.real: /usr/local/lib/libur_adapter_level_zero.so.0 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":12.782980014,"data":"\r\n"}
+,{"stream_name":"stdout","time":12.783001706,"data":"/sbin/ldconfig.real: /usr/local/lib/libtcm.so.1 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":12.783007453,"data":"\r\n"}
+,{"stream_name":"stdout","time":12.783011933000001,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbbbind.so.3 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":12.78301686,"data":"\r\n"}
+,{"stream_name":"stdout","time":12.783221677,"data":"/sbin/ldconfig.real: /usr/local/lib/libur_adapter_level_zero_v2.so.0 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":12.783231299,"data":"\r\n"}
+,{"stream_name":"stdout","time":12.783235074,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbbbind_2_0.so.3 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":12.783239357,"data":"\r\n"}
+,{"stream_name":"stdout","time":12.783243192,"data":"/sbin/ldconfig.real: /usr/local/lib/libur_loader.so.0 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":12.783247541,"data":"\r\n"}
+,{"stream_name":"stdout","time":12.783251564,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbb.so.12 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":12.783255732,"data":"\r\n"}
+,{"stream_name":"stdout","time":12.783287431,"data":"/sbin/ldconfig.real: /usr/local/lib/libumf.so.1 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":12.7832929,"data":"\r\n"}
+,{"stream_name":"stdout","time":12.783296942,"data":"/sbin/ldconfig.real: /usr/local/lib/libur_adapter_opencl.so.0 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":12.783310626,"data":"\r\n"}
+,{"stream_name":"stdout","time":12.783368807,"data":"/sbin/ldconfig.real: /usr/local/lib/libtcm_debug.so.1 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":12.783432137,"data":"\r\n"}
+,{"stream_name":"stdout","time":12.783443424,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbbmalloc_proxy.so.2 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":12.783447263,"data":"\r\n"}
+,{"stream_name":"stdout","time":12.783450461,"data":"/sbin/ldconfig.real: /usr/local/lib/libtbbmalloc.so.2 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":12.783453957999999,"data":"\r\n"}
+,{"stream_name":"stdout","time":12.783457006999999,"data":"/sbin/ldconfig.real: /usr/local/lib/libhwloc.so.15 is not a symbolic link\r\n"}
+,{"stream_name":"stdout","time":12.783461196,"data":"\r\n"}
+,{"stream_name":"stderr","time":16.441034533,"data":"/tmp/repo/scripts/colab_run.py:54: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":16.441062358,"data":"  bundle.extractall(CACHE)\n"}
+,{"stream_name":"stdout","time":44.843143054,"data":"00:03.097  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library\n"}
+,{"stream_name":"stdout","time":46.406026842,"data":"00:04.660  render           | Saved: '/tmp/frames/frame_0001.png'\n"}
+,{"stream_name":"stdout","time":46.407309119,"data":"Rendering on: Tesla T4, Tesla T4\n"}
+,{"stream_name":"stdout","time":46.407322756,"data":"FRAME 1/4 done\n"}
+,{"stream_name":"stdout","time":47.340017601,"data":"00:05.594  render           | Saved: '/tmp/frames/frame_0002.png'\n"}
+,{"stream_name":"stdout","time":47.340198586,"data":"FRAME 2/4 done\n"}
+,{"stream_name":"stdout","time":48.436918027,"data":"00:06.691  render           | Saved: '/tmp/frames/frame_0003.png'\n"}
+,{"stream_name":"stdout","time":48.437141369,"data":"FRAME 3/4 done\n"}
+,{"stream_name":"stdout","time":49.516524691,"data":"00:07.770  render           | Saved: '/tmp/frames/frame_0004.png'\n"}
+,{"stream_name":"stdout","time":49.516754454,"data":"FRAME 4/4 done\n"}
+,{"stream_name":"stdout","time":49.807442396,"data":"Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)\n"}
+,{"stream_name":"stdout","time":49.818118689,"data":"\n"}
+,{"stream_name":"stdout","time":49.818134258,"data":"Blender quit\n"}
+,{"stream_name":"stderr","time":50.142210178,"data":"ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers\n"}
+,{"stream_name":"stderr","time":50.142248026,"data":"  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)\n"}
+,{"stream_name":"stderr","time":50.142257475,"data":"  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared\n"}
+,{"stream_name":"stderr","time":50.150456025,"data":"  libavutil      58. 29.100 / 58. 29.100\n"}
+,{"stream_name":"stderr","time":50.150763477,"data":"  libavcodec     60. 31.102 / 60. 31.102\n"}
+,{"stream_name":"stderr","time":50.150771701,"data":"  libavformat    60. 16.100 / 60. 16.100\n"}
+,{"stream_name":"stderr","time":50.150776788,"data":"  libavdevice    60.  3.100 / 60.  3.100\n"}
+,{"stream_name":"stderr","time":50.15078166,"data":"  libavfilter     9. 12.100 /  9. 12.100\n"}
+,{"stream_name":"stderr","time":50.150786457,"data":"  libswscale      7.  5.100 /  7.  5.100\n"}
+,{"stream_name":"stderr","time":50.150793739,"data":"  libswresample   4. 12.100 /  4. 12.100\n"}
+,{"stream_name":"stderr","time":50.150798239,"data":"  libpostproc    57.  3.100 / 57.  3.100\n"}
+,{"stream_name":"stderr","time":50.21963245,"data":"Input #0, image2, from '/tmp/frames/frame_%04d.png':\n"}
+,{"stream_name":"stderr","time":50.21977069,"data":"  Duration: 00:00:00.16, start: 0.000000, bitrate: N/A\n"}
+,{"stream_name":"stderr","time":50.221089448,"data":"  Stream #0:0: Video: png, rgba(pc, gbr/bt709/iec61966-2-1), 960x540 [SAR 2834:2834 DAR 16:9], 25 fps, 25 tbr, 25 tbn\n"}
+,{"stream_name":"stderr","time":50.233194193,"data":"Stream mapping:\n"}
+,{"stream_name":"stderr","time":50.233206694,"data":"  Stream #0:0 -\u003e #0:0 (png (native) -\u003e png (native))\n"}
+,{"stream_name":"stderr","time":50.233209818,"data":"Press [q] to stop, [?] for help\n"}
+,{"stream_name":"stderr","time":50.27297434,"data":"Output #0, image2, to '/tmp/repo/output/preview.png':\n"}
+,{"stream_name":"stderr","time":50.27299161,"data":"  Metadata:\n"}
+,{"stream_name":"stderr","time":50.272994588,"data":"    encoder         : Lavf60.16.100\n"}
+,{"stream_name":"stderr","time":50.273039637,"data":"  Stream #0:0: Video: png, rgba(pc, gbr/bt709/iec61966-2-1, progressive), 1928x1088 [SAR 2834:2834 DAR 241:136], q=2-31, 200 kb/s, 6.25 fps, 6.25 tbn\n"}
+,{"stream_name":"stderr","time":50.273043642,"data":"    Metadata:\n"}
+,{"stream_name":"stderr","time":50.273045915,"data":"      encoder         : Lavc60.31.102 png\n"}
+,{"stream_name":"stderr","time":50.749304015,"data":"[image2 @ 0x581231fe6d00] The specified filename '/tmp/repo/output/preview.png' does not contain an image sequence pattern or a pattern is invalid.\n"}
+,{"stream_name":"stderr","time":50.749343511,"data":"[image2 @ 0x581231fe6d00] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.\n"}
+,{"stream_name":"stderr","time":50.750963893,"data":"frame=    0 fps=0.0 q=-0.0 size=       0kB time=00:00:00.00 bitrate=N/A speed=   0x    \r[out#0/image2 @ 0x581231fe65c0] video:2837kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown\n"}
+,{"stream_name":"stderr","time":50.750999303,"data":"frame=    1 fps=0.0 q=-0.0 Lsize=N/A time=00:00:00.00 bitrate=N/A speed=   0x    \n"}
+,{"stream_name":"stdout","time":50.794547216,"data":"Downloading blender-5.3.1-linux-x64.tar.xz\n"}
+,{"stream_name":"stdout","time":50.794565891,"data":"Done: /tmp/repo/output/preview.png\n"}
+,{"stream_name":"stderr","time":53.232764094,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":53.232815386,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":53.551890623,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":53.551915504,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":55.621604963,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":56.706716244,"data":"[NbConvertApp] Writing 306962 bytes to __results__.html\n"}
 ]
