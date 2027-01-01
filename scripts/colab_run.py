@@ -4,6 +4,7 @@ Usage in a Colab cell:  !python scripts/colab_run.py
 """
 import hashlib
 import json
+import os
 import re
 import subprocess
 import tarfile
@@ -13,7 +14,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-CACHE = Path("/content/blender") if Path("/content").is_dir() else ROOT / "cache"
+CACHE = Path(os.environ.get("BLENDER_CACHE") or ("/content/blender" if Path("/content").is_dir() else ROOT / "cache"))
 OUTPUT = ROOT / "output" / "render_test.png"
 LIBRARIES = ["libxi6", "libxxf86vm1", "libxfixes3", "libxrender1", "libxkbcommon0", "libsm6", "libgl1"]
 

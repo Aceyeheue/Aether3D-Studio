@@ -1,0 +1,50 @@
+name: Test render on Kaggle
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [blender-4.0.2-cycles-setup]
+    paths: ["scripts/**", "config/**", ".github/workflows/render.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kaggle-render
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install kaggle
+      - name: Render
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          KAGGLE_USERNAME: ${{ vars.KAGGLE_USERNAME }}
+        run: |
+          set -o pipefail
+          mkdir -p result
+          python scripts/kaggle_job.py 2>&1 | tee result/actions.log
+      - name: Publish result
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp -r result "$RUNNER_TEMP/result"
+          if git fetch --depth 1 origin render-results; then
+            git checkout -f -B render-results FETCH_HEAD
+          else
+            git checkout -f --orphan render-results
+            git rm -rfq .
+          fi
+          rm -rf latest
+          cp -r "$RUNNER_TEMP/result" latest
+          echo "$GITHUB_SHA" > latest/commit.txt
+          git add -f latest
+          git commit -qm "Render result for $GITHUB_SHA"
+          git push origin render-results
