@@ -17,7 +17,7 @@ from render_test import enable_gpu, material  # noqa: E402
 
 FRAMES = 240
 AXIS_Z = 2.4
-CUT = (math.radians(-35), math.radians(215))  # casing arc; the gap faces the camera (-Y)
+CUT = (math.radians(255), math.radians(475))  # casing arc; the gap (105-255 deg) faces the camera (-Y)
 PARTS = []  # (empty, start_frame, duration, offset, spin_speed)
 
 
@@ -224,7 +224,7 @@ def build_engine():
 
     plumbing = module("plumbing", 172, (0, 2.5, 3.5))
     for i in range(11):
-        angle = math.radians(8 + i * 16.5)
+        angle = CUT[0] + (CUT[1] - CUT[0]) * (i + 0.5) / 11
         x0, x1 = random.uniform(-1.6, -0.5), random.uniform(0.8, 2.2)
         pipe(plumbing, [polar(x0, 0.99, angle), polar(x0 + 0.3, 1.10, angle),
                         polar((x0 + x1) / 2, 1.08, angle + random.uniform(-0.12, 0.12)),
@@ -264,7 +264,7 @@ def pose(frame, camera):
     t = (frame - 1) / (FRAMES - 1)
     smooth = t * t * (3 - 2 * t)
     azimuth = math.radians(-132 + 62 * smooth)  # front three-quarter to side
-    distance = 11.8 - 1.4 * math.sin(math.pi * smooth) - 0.6 * smooth
+    distance = 15.5 - 1.6 * math.sin(math.pi * smooth) - 0.8 * smooth
     target = Vector((0.05, 0, AXIS_Z))
     camera.location = target + Vector((distance * math.cos(azimuth), distance * math.sin(azimuth), 1.9 - 0.7 * smooth))
     camera.rotation_euler = (target - camera.location).to_track_quat("-Z", "Y").to_euler()
@@ -295,7 +295,7 @@ def build_studio(scene):
     light("rim warm", (-6, 4, 3), (1.0, 0.5, 0.2), 500, 2)
     light("front fill", (-8, -2, 2.5), (0.65, 0.75, 1.0), 220, 3)
     data = bpy.data.cameras.new("camera")
-    data.lens = 62
+    data.lens = 58
     camera = link("camera", data)
     scene.camera = camera
     return camera
@@ -312,7 +312,7 @@ def main():
     scene.render.engine = production["render_engine"]
     enable_gpu(scene, cycles["device"])
     preview = mode == "preview"
-    scene.cycles.samples = 48 if preview else 96
+    scene.cycles.samples = 48 if preview else 160
     scene.cycles.use_denoising = cycles["use_denoising"]
     scene.cycles.max_bounces = 6
     scene.cycles.sample_clamp_indirect = 4.0
