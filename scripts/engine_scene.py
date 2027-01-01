@@ -200,7 +200,7 @@ def build_engine():
         part = module(f"turbine{i}", 108 + i * 8, (5.5, 0, 0), spin=1.0)
         revolve("disc", [(x - 0.07, 0.14), (x + 0.07, 0.14), (x + 0.08, 0.38), (x - 0.08, 0.38)], titanium, part)
         blade_row(part, x, count, blade_mesh("tb", 0.37, tip, 0.16, 0.12, -38, -55, mat))
-        band("shroud", x - 0.07, x + 0.07, tip + 0.012, tip + 0.012, 0.03, steel, part)
+        band("shroud", x - 0.07, x + 0.07, tip + 0.012, tip + 0.012, 0.03, steel, part, arc=CUT)
 
     nozzle = module("nozzle", 146, (4.5, 0, 0))
     revolve("plug", [(2.65, 0.001), (3.85, 0.001), (3.1, 0.3), (2.65, 0.42)], dark, nozzle)
@@ -294,6 +294,7 @@ def build_studio(scene):
     light("rim blue", (5, 5, 4), (0.15, 0.45, 1.0), 1200, 2)
     light("rim warm", (-6, 4, 3), (1.0, 0.5, 0.2), 500, 2)
     light("front fill", (-8, -2, 2.5), (0.65, 0.75, 1.0), 220, 3)
+    light("inside fill", (1.5, -8, 2.0), (1.0, 0.96, 0.9), 350, 5)
     data = bpy.data.cameras.new("camera")
     data.lens = 58
     camera = link("camera", data)
