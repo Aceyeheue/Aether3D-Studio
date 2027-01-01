@@ -5,7 +5,7 @@ Configuration values from /home/runner/.config/kaggle
 - proxy: None
 - competition: None
 
-Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/acermahmudhussain/aether3d-render-test
+Kernel version 3 successfully pushed.  Please check progress at https://www.kaggle.com/code/acermahmudhussain/aether3d-render-test
 
 acermahmudhussain/aether3d-render-test has status "KernelWorkerStatus.RUNNING"
 
@@ -18,8 +18,8 @@ Downloading preview.png to /home/runner/work/Aether3D-Studio/Aether3D-Studio/kag
 Output file downloaded to /home/runner/work/Aether3D-Studio/Aether3D-Studio/kaggle_job/output/preview.png
 Kernel log downloaded to /home/runner/work/Aether3D-Studio/Aether3D-Studio/kaggle_job/output/aether3d-render-test.log 
 
-  0%|          | 0.00/2.77M [00:00<?, ?B/s]
- 36%|███▌      | 1.00M/2.77M [00:00<00:00, 4.91MB/s]
- 72%|███████▏  | 2.00M/2.77M [00:00<00:00, 6.83MB/s]
-100%|██████████| 2.77M/2.77M [00:00<00:00, 7.63MB/s]
+  0%|          | 0.00/2.43M [00:00<?, ?B/s]
+ 41%|████      | 1.00M/2.43M [00:00<00:01, 1.26MB/s]
+ 82%|████████▏ | 2.00M/2.43M [00:01<00:00, 2.35MB/s]
+100%|██████████| 2.43M/2.43M [00:01<00:00, 2.43MB/s]
 
