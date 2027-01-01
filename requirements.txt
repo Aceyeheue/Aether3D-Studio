@@ -1,0 +1,9 @@
+Core Python dependencies for Aether3D Studio
+
+numpy
+Pillow
+PyYAML
+requests
+tqdm
+python-dotenv
+pydantic
