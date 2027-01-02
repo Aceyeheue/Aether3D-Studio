@@ -1,4 +1,4 @@
-Core Python dependencies for Aether3D Studio
+# Core Python dependencies for Aether3D Studio
 
 numpy
 Pillow
