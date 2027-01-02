@@ -1,0 +1,60 @@
+name: Studio look test
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [stickman-studio]
+    paths: ["aether3d/**", "productions/**", "scripts/studio_*", "tests/**", ".github/workflows/studio.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: studio-look
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest pyyaml
+      - run: python -m pytest -q tests
+      - name: Blender smoke test (CPU, tiny frames)
+        run: |
+          set -o pipefail
+          mkdir -p result
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libgl1 libegl1
+          BIN=$(PYTHONPATH=scripts python -c 'from colab_run import install_blender as i; print("BIN", i("5.3"))' | tee /dev/stderr | sed -n 's/^BIN //p')
+          for engine in eevee cycles; do
+            "$BIN" --background --factory-startup --python-exit-code 1 --python scripts/studio_look.py -- result/smoke_$engine $engine --smoke 2>&1 | tee result/smoke_$engine.log
+          done
+      - name: Publish smoke output
+        if: always()
+        run: bash scripts/studio_publish.sh smoke
+
+  render:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 220
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install kaggle
+      - name: Render on Kaggle
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          KAGGLE_USERNAME: ${{ vars.KAGGLE_USERNAME }}
+        run: |
+          set -o pipefail
+          mkdir -p result
+          python scripts/studio_kaggle.py 2>&1 | tee result/actions.log
+      - name: Publish result
+        if: always()
+        run: bash scripts/studio_publish.sh look
