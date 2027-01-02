@@ -1,0 +1,11 @@
+{
+  "engine": "cycles",
+  "blender": "5.3.1",
+  "smoke": true,
+  "seconds": {
+    "wide": 0.83,
+    "medium": 0.71,
+    "closeup": 0.72
+  },
+  "gpu": "cycles"
+}

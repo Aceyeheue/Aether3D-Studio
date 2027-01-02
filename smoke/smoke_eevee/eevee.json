@@ -1,0 +1,11 @@
+{
+  "engine": "eevee",
+  "blender": "5.3.1",
+  "smoke": true,
+  "seconds": {
+    "wide": 0.79,
+    "medium": 0.64,
+    "closeup": 0.63
+  },
+  "gpu": "eevee"
+}
